@@ -48,7 +48,10 @@ export function gradeExercise(exercise: Exercise, answer: UserAnswer): GradeResu
     case "fill_blank": {
       const a = answer as Extract<UserAnswer, { type: "fill_blank" }>;
       const accepted = [exercise.answer, ...exercise.acceptAlso];
-      return { type: "fill_blank", isCorrect: accepted.some((acc) => normalizedEquals(acc, a.text)) };
+      return {
+        type: "fill_blank",
+        isCorrect: accepted.some((acc) => normalizedEquals(acc, a.text)),
+      };
     }
     case "reorder": {
       const a = answer as Extract<UserAnswer, { type: "reorder" }>;
@@ -82,7 +85,8 @@ function computeLcs(a: string[], b: string[]): string[] {
       const row = dp[i];
       const nextRow = dp[i + 1];
       if (!row || !nextRow) continue;
-      row[j] = a[i] === b[j] ? (nextRow[j + 1] ?? 0) + 1 : Math.max(nextRow[j] ?? 0, row[j + 1] ?? 0);
+      row[j] =
+        a[i] === b[j] ? (nextRow[j + 1] ?? 0) + 1 : Math.max(nextRow[j] ?? 0, row[j + 1] ?? 0);
     }
   }
 

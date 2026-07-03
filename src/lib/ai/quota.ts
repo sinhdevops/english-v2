@@ -50,9 +50,7 @@ export async function checkQuota(
   const kindsInBucket = (Object.keys(QUOTA_BUCKET) as AiKind[]).filter(
     (k) => QUOTA_BUCKET[k] === bucket,
   );
-  const counts = await Promise.all(
-    kindsInBucket.map((k) => store.countSince(userId, k, since)),
-  );
+  const counts = await Promise.all(kindsInBucket.map((k) => store.countSince(userId, k, since)));
   const used = counts.reduce((total, count) => total + count, 0);
   return { ok: used < limit, bucket, limit, used };
 }

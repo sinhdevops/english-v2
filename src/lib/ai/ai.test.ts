@@ -46,7 +46,11 @@ describe("callAI", () => {
   it("calls Gemini and returns validated output on first try", async () => {
     fetchMock.mockResolvedValueOnce(geminiResponse(VALID_EXPLAIN_VOCAB_JSON));
 
-    const result = await callAI("explain_vocab", { word: "hello", level: "A1" }, { userId: USER_ID, store });
+    const result = await callAI(
+      "explain_vocab",
+      { word: "hello", level: "A1" },
+      { userId: USER_ID, store },
+    );
 
     expect(result.ok).toBe(true);
     if (!result.ok) throw new Error("expected ok result");
@@ -71,7 +75,11 @@ describe("callAI", () => {
       .mockResolvedValueOnce(geminiResponse("not valid json"))
       .mockResolvedValueOnce(geminiResponse(VALID_EXPLAIN_VOCAB_JSON));
 
-    const result = await callAI("explain_vocab", { word: "hi", level: "A1" }, { userId: USER_ID, store });
+    const result = await callAI(
+      "explain_vocab",
+      { word: "hi", level: "A1" },
+      { userId: USER_ID, store },
+    );
 
     expect(result.ok).toBe(true);
     expect(fetchMock).toHaveBeenCalledTimes(2);
@@ -82,7 +90,11 @@ describe("callAI", () => {
       .mockResolvedValueOnce(geminiResponse("not valid json"))
       .mockResolvedValueOnce(geminiResponse("still not valid"));
 
-    const result = await callAI("explain_vocab", { word: "bye", level: "A1" }, { userId: USER_ID, store });
+    const result = await callAI(
+      "explain_vocab",
+      { word: "bye", level: "A1" },
+      { userId: USER_ID, store },
+    );
 
     expect(result.ok).toBe(false);
     if (result.ok) throw new Error("expected error result");
@@ -93,7 +105,11 @@ describe("callAI", () => {
   it("returns AI_INVALID_OUTPUT when JSON parses but fails schema validation", async () => {
     fetchMock.mockResolvedValue(geminiResponse(JSON.stringify({ unrelated: true })));
 
-    const result = await callAI("explain_vocab", { word: "ok", level: "A1" }, { userId: USER_ID, store });
+    const result = await callAI(
+      "explain_vocab",
+      { word: "ok", level: "A1" },
+      { userId: USER_ID, store },
+    );
 
     expect(result.ok).toBe(false);
     if (result.ok) throw new Error("expected error result");
@@ -103,7 +119,11 @@ describe("callAI", () => {
   it("returns AI_REQUEST_FAILED when the Gemini HTTP call fails", async () => {
     fetchMock.mockResolvedValue(geminiErrorResponse(503));
 
-    const result = await callAI("explain_vocab", { word: "err", level: "A1" }, { userId: USER_ID, store });
+    const result = await callAI(
+      "explain_vocab",
+      { word: "err", level: "A1" },
+      { userId: USER_ID, store },
+    );
 
     expect(result.ok).toBe(false);
     if (result.ok) throw new Error("expected error result");

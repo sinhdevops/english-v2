@@ -420,7 +420,10 @@ export interface GenerateReadingPassageInput {
 export const GenerateReadingPassageOutputSchema = z.object({
   title: z.string(),
   passage: z.string(),
-  glossary: z.array(z.object({ word: z.string(), vi: z.string() })).max(5).default([]),
+  glossary: z
+    .array(z.object({ word: z.string(), vi: z.string() }))
+    .max(5)
+    .default([]),
   questions: z
     .array(
       z.object({
@@ -460,7 +463,10 @@ export const GenerateCueCardOutputSchema = z.object({
   topic: z.string(),
   bullets: z.array(z.string()).max(4).default([]),
   idea_keywords: z.array(z.string()).max(4).default([]),
-  useful_phrases: z.array(z.object({ en: z.string(), vi: z.string() })).max(3).default([]),
+  useful_phrases: z
+    .array(z.object({ en: z.string(), vi: z.string() }))
+    .max(3)
+    .default([]),
 });
 export type GenerateCueCardOutput = z.infer<typeof GenerateCueCardOutputSchema>;
 
@@ -505,7 +511,7 @@ export function buildRoleplayTurnPrompt(input: RoleplayTurnInput): PromptMessage
       `Bạn đóng vai ${input.role} trong tình huống "${input.situation}". Nói tiếng Anh level ${input.level}, ` +
       "mỗi lượt ≤2 câu + hỏi lại để duy trì hội thoại. Sau MỖI lượt của học viên, thêm dòng cuối:\n" +
       "💡 {gợi ý ngắn tiếng Việt: sửa lỗi hoặc cách nói tự nhiên hơn, 1 câu}.\n" +
-      "Sau 8 lượt, kết thúc bằng 3 nhận xét tổng. Trả lời dạng JSON: {\"reply\":\"...\"}",
+      'Sau 8 lượt, kết thúc bằng 3 nhận xét tổng. Trả lời dạng JSON: {"reply":"..."}',
     user: historyText || "(bắt đầu hội thoại)",
   };
 }

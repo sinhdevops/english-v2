@@ -96,10 +96,7 @@ export async function callAI<K extends AiKind>(
 
   const quota = await checkQuota(ctx.store, ctx.userId, kind);
   if (!quota.ok) {
-    return err(
-      "QUOTA_EXCEEDED",
-      `Daily quota reached for "${quota.bucket}" (${quota.limit}/day)`,
-    );
+    return err("QUOTA_EXCEEDED", `Daily quota reached for "${quota.bucket}" (${quota.limit}/day)`);
   }
 
   try {

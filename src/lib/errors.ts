@@ -3,8 +3,7 @@
  * server/client boundary, so callers always get a typed, serializable result.
  */
 export type Result<T> =
-  | { ok: true; data: T }
-  | { ok: false; error: { code: string; message: string } };
+  { ok: true; data: T } | { ok: false; error: { code: string; message: string } };
 
 export function ok<T>(data: T): Result<T> {
   return { ok: true, data };

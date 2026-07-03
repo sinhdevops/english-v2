@@ -30,7 +30,9 @@ export interface AiCacheStore {
 }
 
 export function computeInputHash(kind: string, input: unknown): string {
-  return createHash("sha256").update(kind + JSON.stringify(input)).digest("hex");
+  return createHash("sha256")
+    .update(kind + JSON.stringify(input))
+    .digest("hex");
 }
 
 /** In-memory AiCacheStore for tests and local dev without a database. */
