@@ -1,0 +1,256 @@
+{
+  "id": "l1-d10",
+  "levelId": 1,
+  "dayNumber": 10,
+  "title": "Ôn tập tuần 1 + mini test",
+  "objectiveVi": "Củng cố các kiến thức đã học trong tuần 1 (bài 1-9) và tự đánh giá tiến bộ của bản thân.",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Hôm nay chúng ta sẽ ôn lại tất cả các kiến thức đã học trong tuần đầu tiên: chào hỏi, giới thiệu bản thân, các động từ 'to be', 'there is/are', thì hiện tại đơn (present simple), và cách phát âm các âm khó. Đây là cơ hội để bạn củng cố và kiểm tra lại kiến thức của mình.",
+      "contentEn": "Today we will review all the knowledge learned in the first week: greetings, self-introduction, verbs 'to be', 'there is/are', present simple tense, and pronunciation of tricky sounds. This is your chance to consolidate and test your knowledge.",
+      "examples": [
+        {
+          "en": "Hello, I am Anna. Nice to meet you.",
+          "vi": "Xin chào, tôi là Anna. Rất vui được gặp bạn."
+        },
+        {
+          "en": "There is a cat in the house.",
+          "vi": "Có một con mèo trong nhà."
+        },
+        {
+          "en": "I like coffee.",
+          "vi": "Tôi thích cà phê."
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "student",
+          "ipa": "/ˈstjuːdnt/",
+          "meaningVi": "học sinh, sinh viên",
+          "meaningEnSimple": "a person who is studying at a school or college",
+          "collocations": [
+            "a good student",
+            "study student"
+          ],
+          "example": "I am a student.",
+          "audioFile": "/audio/l1-d10/1-vocab-student.mp3"
+        },
+        {
+          "word": "teacher",
+          "ipa": "/ˈtiːtʃər/",
+          "meaningVi": "giáo viên",
+          "meaningEnSimple": "a person whose job is to teach students",
+          "collocations": [
+            "an English teacher",
+            "my teacher"
+          ],
+          "example": "She is my teacher.",
+          "audioFile": "/audio/l1-d10/1-vocab-teacher.mp3"
+        },
+        {
+          "word": "house",
+          "ipa": "/haʊs/",
+          "meaningVi": "nhà",
+          "meaningEnSimple": "a building that people live in",
+          "collocations": [
+            "my house",
+            "a big house"
+          ],
+          "example": "This is my house.",
+          "audioFile": "/audio/l1-d10/1-vocab-house.mp3"
+        },
+        {
+          "word": "dog",
+          "ipa": "/dɒɡ/",
+          "meaningVi": "con chó",
+          "meaningEnSimple": "a common pet animal",
+          "collocations": [
+            "a pet dog",
+            "play with dog"
+          ],
+          "example": "I have a dog.",
+          "audioFile": "/audio/l1-d10/1-vocab-dog.mp3"
+        },
+        {
+          "word": "cat",
+          "ipa": "/kæt/",
+          "meaningVi": "con mèo",
+          "meaningEnSimple": "a common pet animal often kept at home",
+          "collocations": [
+            "a black cat",
+            "cat food"
+          ],
+          "example": "My cat is cute.",
+          "audioFile": "/audio/l1-d10/1-vocab-cat.mp3"
+        },
+        {
+          "word": "like",
+          "ipa": "/laɪk/",
+          "meaningVi": "thích",
+          "meaningEnSimple": "to find something pleasant or enjoyable",
+          "collocations": [
+            "I like",
+            "like to do"
+          ],
+          "example": "I like coffee.",
+          "audioFile": "/audio/l1-d10/1-vocab-like.mp3"
+        },
+        {
+          "word": "go",
+          "ipa": "/ɡoʊ/",
+          "meaningVi": "đi",
+          "meaningEnSimple": "to move from one place to another",
+          "collocations": [
+            "go home",
+            "go to work"
+          ],
+          "example": "I go to work.",
+          "audioFile": "/audio/l1-d10/1-vocab-go.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "Ôn tập To Be, There is/are, Present Simple",
+      "formula": "To Be: S + am/is/are + N/Adj; There is/are: There is/are + N; Present Simple: S + V(s/es)",
+      "explanationVi": "Ôn lại ba cấu trúc ngữ pháp cơ bản: 'To be' (là, thì, ở) dùng để giới thiệu, mô tả. 'There is/are' (có) dùng để nói về sự tồn tại của vật/người. Thì hiện tại đơn (Present Simple) dùng cho thói quen, sự thật.",
+      "examples": [
+        {
+          "en": "I am from Vietnam.",
+          "vi": "Tôi đến từ Việt Nam."
+        },
+        {
+          "en": "There is a book on the table.",
+          "vi": "Có một quyển sách trên bàn."
+        },
+        {
+          "en": "She works in a hospital.",
+          "vi": "Cô ấy làm việc ở bệnh viện."
+        }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d10/3-listen.mp3",
+      "transcript": "Hello, my name is Linh. I am a student. There is a small dog in my house. I like dogs. My teacher is very kind. She goes to school every day.",
+      "exercises": [
+        {
+          "id": "e1-listen",
+          "explainVi": "Linh giới thiệu mình là học sinh.",
+          "type": "mcq",
+          "q": "Linh làm nghề gì?",
+          "options": [
+            "Teacher",
+            "Doctor",
+            "Student",
+            "Engineer"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e2-listen",
+          "explainVi": "Nghe thấy 'small dog' trong nhà.",
+          "type": "mcq",
+          "q": "Có con vật nào trong nhà Linh?",
+          "options": [
+            "Cat",
+            "Bird",
+            "Fish",
+            "Dog"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Hãy nói 3 câu để giới thiệu bản thân, một người bạn biết và một vật trong nhà bạn.",
+      "sampleAnswer": "Hello, my name is [Your Name]. He is my friend. There is a chair in my room.",
+      "checklist": [
+        "Sử dụng đúng 'am/is/are'",
+        "Dùng 'there is/are' khi nói về sự vật",
+        "Phát âm rõ ràng các âm cuối"
+      ]
+    },
+    {
+      "id": "b6-write",
+      "type": "write",
+      "promptText": "Viết một đoạn văn ngắn (ít nhất 4 câu) nói về một ngày bình thường của bạn. Sử dụng thì hiện tại đơn và các từ đã học.",
+      "minWords": 20,
+      "checklist": [
+        "Sử dụng thì hiện tại đơn cho các hành động hàng ngày",
+        "Có ít nhất một câu dùng 'to be'",
+        "Có ít nhất một câu dùng 'there is/are'",
+        "Viết hoa chữ cái đầu câu và có dấu chấm cuối câu"
+      ]
+    },
+    {
+      "id": "b7-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e1-quiz",
+          "explainVi": "Thì hiện tại đơn với 'she' cần thêm 's' vào động từ.",
+          "type": "mcq",
+          "q": "Chọn câu đúng: She ___ coffee.",
+          "options": [
+            "like",
+            "likes",
+            "liking",
+            "liked"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2-quiz",
+          "explainVi": "Vì 'a book' là số ít nên dùng 'is'.",
+          "type": "fill_blank",
+          "q": "There ___ a book on the table.",
+          "answer": "is",
+          "acceptAlso": []
+        },
+        {
+          "id": "e3-quiz",
+          "explainVi": "Thứ tự đúng là chủ ngữ, động từ 'to be', bổ ngữ.",
+          "type": "reorder",
+          "words": [
+            "am",
+            "I",
+            "student",
+            "a"
+          ],
+          "answer": "I am a student"
+        },
+        {
+          "id": "e4-quiz",
+          "explainVi": "Đây là câu phủ định của thì hiện tại đơn với 'I', cần dùng 'do not'.",
+          "type": "tfng",
+          "statement": "'I don't like cats.' means I am a cat hater.",
+          "answer": "NG"
+        },
+        {
+          "id": "e5-quiz",
+          "explainVi": "Nghe và chép lại chính xác câu.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d10/6-dictation-e5-quiz.mp3",
+          "answer": "My name is John. I am a teacher."
+        }
+      ]
+    },
+    {
+      "id": "b8-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hôm nay, hãy thử nói chuyện với một người bạn hoặc người thân về một ngày của bạn bằng tiếng Anh (dùng các câu hiện tại đơn) hoặc tự ghi âm lại và nghe."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "l1-d9",
+  "levelId": 1,
+  "dayNumber": 9,
+  "title": "Tôi thích, tôi không thích",
+  "objectiveVi": "Nói về sở thích và dùng câu phủ định present simple",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Hôm nay chúng ta sẽ học cách bày tỏ điều bạn thích hoặc không thích. Chúng ta dùng các động từ như 'like' (thích), 'love' (yêu thích), và 'hate' (ghét). Để tạo câu phủ định (nói 'không thích'), chúng ta thêm 'don't' hoặc 'doesn't' trước động từ chính. Nhớ rằng 'don't' là viết tắt của 'do not', và 'doesn't' là viết tắt của 'does not'.",
+      "contentEn": "Today we learn how to express things you like or dislike. We use verbs like 'like', 'love', and 'hate'. To make negative sentences (to say 'do not like'), we add 'don't' or 'doesn't' before the main verb. Remember 'don't' is short for 'do not', and 'doesn't' is short for 'does not'.",
+      "examples": [
+        {
+          "en": "I like coffee.",
+          "vi": "Tôi thích cà phê."
+        },
+        {
+          "en": "She doesn't like tea.",
+          "vi": "Cô ấy không thích trà."
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "like",
+          "ipa": "/laɪk/",
+          "meaningVi": "thích",
+          "meaningEnSimple": "to enjoy something",
+          "collocations": [
+            "like music",
+            "like to read"
+          ],
+          "example": "I like music.",
+          "audioFile": "/audio/l1-d9/1-vocab-like.mp3"
+        },
+        {
+          "word": "love",
+          "ipa": "/lʌv/",
+          "meaningVi": "yêu thích, rất thích",
+          "meaningEnSimple": "to like very much",
+          "collocations": [
+            "love coffee",
+            "love books"
+          ],
+          "example": "I love coffee.",
+          "audioFile": "/audio/l1-d9/1-vocab-love.mp3"
+        },
+        {
+          "word": "hate",
+          "ipa": "/heɪt/",
+          "meaningVi": "ghét",
+          "meaningEnSimple": "to strongly dislike something",
+          "collocations": [
+            "hate sport",
+            "hate noise"
+          ],
+          "example": "I hate sport.",
+          "audioFile": "/audio/l1-d9/1-vocab-hate.mp3"
+        },
+        {
+          "word": "music",
+          "ipa": "/ˈmjuːzɪk/",
+          "meaningVi": "âm nhạc",
+          "meaningEnSimple": "sounds that are sung or played on instruments",
+          "collocations": [
+            "listen to music",
+            "pop music"
+          ],
+          "example": "I like music.",
+          "audioFile": "/audio/l1-d9/1-vocab-music.mp3"
+        },
+        {
+          "word": "coffee",
+          "ipa": "/ˈkɒfi/",
+          "meaningVi": "cà phê",
+          "meaningEnSimple": "a dark brown drink made from roasted coffee beans",
+          "collocations": [
+            "drink coffee",
+            "black coffee"
+          ],
+          "example": "Do you like coffee?",
+          "audioFile": "/audio/l1-d9/1-vocab-coffee.mp3"
+        },
+        {
+          "word": "tea",
+          "ipa": "/tiː/",
+          "meaningVi": "trà",
+          "meaningEnSimple": "a hot drink made by pouring boiling water over dried tea leaves",
+          "collocations": [
+            "drink tea",
+            "green tea"
+          ],
+          "example": "I don't like tea.",
+          "audioFile": "/audio/l1-d9/1-vocab-tea.mp3"
+        },
+        {
+          "word": "read",
+          "ipa": "/riːd/",
+          "meaningVi": "đọc",
+          "meaningEnSimple": "to look at written words and understand them",
+          "collocations": [
+            "read a book",
+            "read a newspaper"
+          ],
+          "example": "I like to read.",
+          "audioFile": "/audio/l1-d9/1-vocab-read.mp3"
+        },
+        {
+          "word": "sport",
+          "ipa": "/spɔːrt/",
+          "meaningVi": "thể thao",
+          "meaningEnSimple": "a game or competition that requires physical effort and skill",
+          "collocations": [
+            "play sport",
+            "like sport"
+          ],
+          "example": "Do you like sport?",
+          "audioFile": "/audio/l1-d9/1-vocab-sport.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "Câu phủ định: don't / doesn't",
+      "formula": "S + don't / doesn't + V (nguyên mẫu)",
+      "explanationVi": "Để tạo câu phủ định ở thì hiện tại đơn, chúng ta dùng 'don't' hoặc 'doesn't' trước động từ chính. 'Don't' dùng cho các chủ ngữ: I, you, we, they. 'Doesn't' dùng cho các chủ ngữ: he, she, it (ngôi thứ ba số ít). Động từ theo sau 'don't/doesn't' luôn giữ nguyên mẫu (không thêm 's/es').",
+      "examples": [
+        {
+          "en": "I don't like green tea.",
+          "vi": "Tôi không thích trà xanh."
+        },
+        {
+          "en": "He doesn't love coffee.",
+          "vi": "Anh ấy không thích cà phê."
+        },
+        {
+          "en": "We don't hate music.",
+          "vi": "Chúng tôi không ghét âm nhạc."
+        }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d9/3-listen.mp3",
+      "transcript": "1. I like coffee. 2. She doesn't like sport. 3. We love music. 4. He doesn't read books.",
+      "exercises": [
+        {
+          "id": "e1",
+          "explainVi": "Câu số 1 nói về 'coffee'.",
+          "type": "mcq",
+          "q": "Người nói trong câu 1 thích gì?",
+          "options": [
+            "tea",
+            "coffee",
+            "music",
+            "sport"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2",
+          "explainVi": "Câu số 2 dùng 'doesn't like sport' nghĩa là không thích thể thao.",
+          "type": "mcq",
+          "q": "Cô ấy (she) không thích gì?",
+          "options": [
+            "music",
+            "coffee",
+            "sport",
+            "books"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e3",
+          "explainVi": "Câu số 4 nói 'He doesn't read books', tức là anh ấy không đọc sách.",
+          "type": "mcq",
+          "q": "Anh ấy (he) không làm gì?",
+          "options": [
+            "listen to music",
+            "drink coffee",
+            "read books",
+            "play sport"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "I like ___. I don't like ___. He doesn't like ___.",
+      "sampleAnswer": "I like music. I don't like tea. He doesn't like sport.",
+      "checklist": [
+        "Đọc rõ âm /oʊ/ trong 'don't' và âm /ʌ/ trong 'doesn't'",
+        "Luyện tập ngắt nghỉ tự nhiên giữa các câu",
+        "Thay thế vào chỗ trống bằng sở thích của bạn"
+      ]
+    },
+    {
+      "id": "b6-write",
+      "type": "write",
+      "promptText": "Viết 3 câu về sở thích của bạn và 3 câu về những điều bạn không thích. Có thể dùng các từ vựng đã học.",
+      "minWords": 10,
+      "checklist": [
+        "Sử dụng 'like', 'love' hoặc 'hate' cho câu khẳng định.",
+        "Sử dụng 'don't' hoặc 'doesn't' (nếu nói về người khác) cho câu phủ định.",
+        "Viết hoa chữ cái đầu câu và đặt dấu chấm cuối câu."
+      ]
+    },
+    {
+      "id": "b7-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e4",
+          "explainVi": "Khi chủ ngữ là 'I', chúng ta dùng 'don't' để phủ định.",
+          "type": "mcq",
+          "q": "Chọn từ đúng: I ___ like tea.",
+          "options": [
+            "doesn't",
+            "don't",
+            "not",
+            "do"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e5",
+          "explainVi": "Khi chủ ngữ là 'She' (ngôi thứ 3 số ít), chúng ta dùng 'doesn't'.",
+          "type": "fill_blank",
+          "q": "She ___ like sport.",
+          "answer": "doesn't",
+          "acceptAlso": []
+        },
+        {
+          "id": "e6",
+          "explainVi": "Sắp xếp đúng thứ tự: Chủ ngữ (We) + phủ định (don't) + động từ (love) + tân ngữ (music).",
+          "type": "reorder",
+          "words": [
+            "We",
+            "music",
+            "don't",
+            "love"
+          ],
+          "answer": "We don't love music"
+        },
+        {
+          "id": "e7",
+          "explainVi": "'Hate' nghĩa là 'ghét', là phủ định mạnh của 'like'.",
+          "type": "tfng",
+          "statement": "If you hate coffee, it means you like coffee a little.",
+          "answer": "F"
+        },
+        {
+          "id": "e8",
+          "explainVi": "Nghe và chép lại chính xác câu.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d9/6-dictation-e8.mp3",
+          "answer": "He doesn't like coffee."
+        }
+      ]
+    },
+    {
+      "id": "b8-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hôm nay, hãy nói với một người bạn hoặc thành viên gia đình (bằng tiếng Anh) 1 điều bạn thích và 1 điều bạn không thích."
+    }
+  ]
+}

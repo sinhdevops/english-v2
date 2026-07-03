@@ -1,0 +1,248 @@
+{
+  "id": "l1-d4",
+  "levelId": 1,
+  "dayNumber": 4,
+  "title": "Gia đình tôi",
+  "objectiveVi": "Gọi tên thành viên gia đình và giới thiệu người thân bằng tiếng Anh.",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Khi muốn giới thiệu một thành viên trong gia đình, chúng ta dùng cấu trúc 'This is my...' cho số ít và 'These are my...' cho số nhiều. Đây là cách đơn giản và lịch sự để giới thiệu người thân.",
+      "contentEn": "When introducing a family member, use 'This is my...' for one person, and 'These are my...' for more than one. It's a simple and polite way to introduce your relatives.",
+      "examples": [
+        {
+          "en": "This is my mother.",
+          "vi": "Đây là mẹ tôi."
+        },
+        {
+          "en": "These are my parents.",
+          "vi": "Đây là bố mẹ tôi."
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "family",
+          "ipa": "/ˈfæm.əl.i/",
+          "meaningVi": "gia đình",
+          "meaningEnSimple": "a group of people related to each other",
+          "collocations": [
+            "my family",
+            "close family"
+          ],
+          "example": "This is my family.",
+          "audioFile": "/audio/l1-d4/1-vocab-family.mp3"
+        },
+        {
+          "word": "mother",
+          "ipa": "/ˈmʌð.ər/",
+          "meaningVi": "mẹ",
+          "meaningEnSimple": "a female parent",
+          "collocations": [
+            "my mother",
+            "mother love"
+          ],
+          "example": "This is my mother, Anna.",
+          "audioFile": "/audio/l1-d4/1-vocab-mother.mp3"
+        },
+        {
+          "word": "father",
+          "ipa": "/ˈfɑːð.ər/",
+          "meaningVi": "bố",
+          "meaningEnSimple": "a male parent",
+          "collocations": [
+            "my father",
+            "father figure"
+          ],
+          "example": "This is my father, Tom.",
+          "audioFile": "/audio/l1-d4/1-vocab-father.mp3"
+        },
+        {
+          "word": "sister",
+          "ipa": "/ˈsɪs.tər/",
+          "meaningVi": "chị/em gái",
+          "meaningEnSimple": "a girl or woman who has the same parents as you",
+          "collocations": [
+            "my sister",
+            "older sister"
+          ],
+          "example": "This is my sister, Linh.",
+          "audioFile": "/audio/l1-d4/1-vocab-sister.mp3"
+        },
+        {
+          "word": "brother",
+          "ipa": "/ˈbrʌð.ər/",
+          "meaningVi": "anh/em trai",
+          "meaningEnSimple": "a boy or man who has the same parents as you",
+          "collocations": [
+            "my brother",
+            "younger brother"
+          ],
+          "example": "This is my brother, Nam.",
+          "audioFile": "/audio/l1-d4/1-vocab-brother.mp3"
+        },
+        {
+          "word": "parents",
+          "ipa": "/ˈpeə.rənts/",
+          "meaningVi": "bố mẹ",
+          "meaningEnSimple": "your mother and father",
+          "collocations": [
+            "my parents",
+            "good parents"
+          ],
+          "example": "These are my parents.",
+          "audioFile": "/audio/l1-d4/1-vocab-parents.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "This is my... / These are my...",
+      "formula": "This is my + (danh từ số ít)\nThese are my + (danh từ số nhiều)",
+      "explanationVi": "Dùng 'This is my...' để giới thiệu một người hoặc một vật (số ít). Dùng 'These are my...' để giới thiệu nhiều người hoặc vật (số nhiều). Chú ý 'parents' luôn là số nhiều.",
+      "examples": [
+        {
+          "en": "This is my mother.",
+          "vi": "Đây là mẹ tôi."
+        },
+        {
+          "en": "These are my sisters.",
+          "vi": "Đây là các chị/em gái của tôi."
+        }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d4/3-listen.mp3",
+      "transcript": "1. This is my mother. 2. This is my father. 3. These are my sisters. 4. This is my family.",
+      "exercises": [
+        {
+          "id": "e1",
+          "explainVi": "Câu đầu tiên giới thiệu 'mother' (mẹ).",
+          "type": "mcq",
+          "q": "Câu số 1 giới thiệu ai?",
+          "options": [
+            "father",
+            "mother",
+            "sister",
+            "brother"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2",
+          "explainVi": "Câu số 3 dùng 'These are' vì 'sisters' là số nhiều.",
+          "type": "mcq",
+          "q": "Trong câu số 3, người nói giới thiệu ai?",
+          "options": [
+            "mother",
+            "father",
+            "sisters",
+            "brother"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e3",
+          "explainVi": "Từ 'family' bao gồm tất cả các thành viên.",
+          "type": "mcq",
+          "q": "Câu cuối cùng giới thiệu về cái gì?",
+          "options": [
+            "một người bạn",
+            "một con vật",
+            "gia đình của người nói",
+            "một món đồ"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Đọc và giới thiệu:\n1. This is my mother.\n2. This is my brother.\n3. These are my parents.",
+      "sampleAnswer": "This is my mother. This is my brother. These are my parents.",
+      "checklist": [
+        "Phát âm rõ âm /ð/ trong 'mother', 'father', 'brother', 'these'",
+        "Phát âm rõ âm /s/ cuối từ 'parents'",
+        "Ngữ điệu tự nhiên khi giới thiệu"
+      ]
+    },
+    {
+      "id": "b6-write",
+      "type": "write",
+      "promptText": "Viết 3 câu giới thiệu người thân trong gia đình bạn (ví dụ: mẹ, bố, anh/chị/em).",
+      "minWords": 9,
+      "checklist": [
+        "Sử dụng đúng 'This is my...' hoặc 'These are my...'",
+        "Viết hoa chữ cái đầu câu",
+        "Có dấu chấm cuối câu"
+      ]
+    },
+    {
+      "id": "b7-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e4",
+          "explainVi": "Để giới thiệu một người (số ít) ta dùng 'This is my...'.",
+          "type": "mcq",
+          "q": "Bạn dùng câu nào để giới thiệu mẹ mình?",
+          "options": [
+            "These are my mother.",
+            "This is my mother.",
+            "My mother is this.",
+            "This my mother is."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e5",
+          "explainVi": "'father' là từ đúng để điền vào chỗ trống, phù hợp với ngữ cảnh giới thiệu bố.",
+          "type": "fill_blank",
+          "q": "This is my ___. (bố)",
+          "answer": "father",
+          "acceptAlso": []
+        },
+        {
+          "id": "e6",
+          "explainVi": "Cấu trúc giới thiệu là 'This is my + danh từ'.",
+          "type": "reorder",
+          "words": [
+            "my",
+            "brother",
+            "is",
+            "This"
+          ],
+          "answer": "This is my brother"
+        },
+        {
+          "id": "e7",
+          "explainVi": "Từ 'brother' có chứa âm /ð/ ở giữa từ.",
+          "type": "tfng",
+          "statement": "The word 'brother' has the /ð/ sound.",
+          "answer": "T"
+        },
+        {
+          "id": "e8",
+          "explainVi": "Nghe kỹ và chép lại chính xác câu giới thiệu bố mẹ.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d4/6-dictation-e8.mp3",
+          "answer": "These are my parents."
+        }
+      ]
+    },
+    {
+      "id": "b8-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Tìm một bức ảnh gia đình bạn. Hãy giới thiệu ít nhất 2 thành viên trong ảnh bằng tiếng Anh (nói to)."
+    }
+  ]
+}

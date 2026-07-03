@@ -1,0 +1,269 @@
+{
+  "id": "l1-d6",
+  "levelId": 1,
+  "dayNumber": 6,
+  "title": "Âm cuối — thói quen vàng",
+  "objectiveVi": "Đọc rõ âm cuối /s/ /t/ /k/, không nuốt âm cuối như tiếng Việt.",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Trong tiếng Anh, âm cuối rất quan trọng. Người Việt thường có thói quen bỏ qua âm cuối, nhưng điều này có thể làm người bản xứ khó hiểu hoặc nhầm lẫn sang từ khác. Hôm nay chúng ta sẽ tập trung vào các âm cuối /s/, /t/, /k/.",
+      "contentEn": "English final sounds are crucial. Vietnamese speakers often drop them, which can lead to misunderstandings. Today, we focus on /s/, /t/, and /k/ at the end of words.",
+      "examples": [
+        {
+          "en": "book /bʊk/ (not 'boo')",
+          "vi": "quyển sách (không đọc 'bu')"
+        },
+        {
+          "en": "cat /kæt/ (not 'ca')",
+          "vi": "con mèo (không đọc 'cà')"
+        },
+        {
+          "en": "cups /kʌps/ (not 'cup')",
+          "vi": "những cái cốc (không đọc 'cúp')"
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "books",
+          "ipa": "/bʊks/",
+          "meaningVi": "những quyển sách",
+          "meaningEnSimple": "more than one book",
+          "collocations": [
+            "many books",
+            "read books"
+          ],
+          "example": "I have two books.",
+          "audioFile": "/audio/l1-d6/1-vocab-books.mp3"
+        },
+        {
+          "word": "cats",
+          "ipa": "/kæts/",
+          "meaningVi": "những con mèo",
+          "meaningEnSimple": "more than one cat",
+          "collocations": [
+            "pet cats",
+            "three cats"
+          ],
+          "example": "My friend has three cats.",
+          "audioFile": "/audio/l1-d6/1-vocab-cats.mp3"
+        },
+        {
+          "word": "cups",
+          "ipa": "/kʌps/",
+          "meaningVi": "những cái cốc",
+          "meaningEnSimple": "more than one cup",
+          "collocations": [
+            "coffee cups",
+            "plastic cups"
+          ],
+          "example": "These are my coffee cups.",
+          "audioFile": "/audio/l1-d6/1-vocab-cups.mp3"
+        },
+        {
+          "word": "maps",
+          "ipa": "/mæps/",
+          "meaningVi": "những bản đồ",
+          "meaningEnSimple": "more than one map",
+          "collocations": [
+            "world maps",
+            "city maps"
+          ],
+          "example": "We need maps for the trip.",
+          "audioFile": "/audio/l1-d6/1-vocab-maps.mp3"
+        },
+        {
+          "word": "desks",
+          "ipa": "/dɛsks/",
+          "meaningVi": "những cái bàn học",
+          "meaningEnSimple": "more than one desk",
+          "collocations": [
+            "office desks",
+            "school desks"
+          ],
+          "example": "There are five desks in the room.",
+          "audioFile": "/audio/l1-d6/1-vocab-desks.mp3"
+        },
+        {
+          "word": "hats",
+          "ipa": "/hæts/",
+          "meaningVi": "những cái mũ",
+          "meaningEnSimple": "more than one hat",
+          "collocations": [
+            "winter hats",
+            "fancy hats"
+          ],
+          "example": "She likes collecting hats.",
+          "audioFile": "/audio/l1-d6/1-vocab-hats.mp3"
+        },
+        {
+          "word": "bikes",
+          "ipa": "/baɪks/",
+          "meaningVi": "những chiếc xe đạp",
+          "meaningEnSimple": "more than one bike",
+          "collocations": [
+            "mountain bikes",
+            "ride bikes"
+          ],
+          "example": "They have new bikes.",
+          "audioFile": "/audio/l1-d6/1-vocab-bikes.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "Danh từ số nhiều thêm -s",
+      "formula": "Danh từ số ít + -s = Danh từ số nhiều",
+      "explanationVi": "Hầu hết các danh từ trong tiếng Anh đều chuyển thành dạng số nhiều bằng cách thêm '-s' vào cuối. Âm '-s' này thường được đọc là /s/ hoặc /z/. Hôm nay, chúng ta tập trung vào những từ có âm cuối là /s/ (ví dụ: books, cats, cups). Hãy cố gắng đọc rõ âm /s/ cuối này.",
+      "examples": [
+        {
+          "en": "One book, two books.",
+          "vi": "Một quyển sách, hai quyển sách."
+        },
+        {
+          "en": "A cat, many cats.",
+          "vi": "Một con mèo, nhiều con mèo."
+        },
+        {
+          "en": "This is a cup. These are cups.",
+          "vi": "Đây là một cái cốc. Đây là những cái cốc."
+        }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d6/3-listen.mp3",
+      "transcript": "1. books 2. cat 3. maps 4. desk 5. I like hats. 6. My cats sleep.",
+      "exercises": [
+        {
+          "id": "e1",
+          "explainVi": "Từ 'books' có âm cuối /s/ rõ ràng.",
+          "type": "mcq",
+          "q": "Từ nào bạn nghe có âm cuối /s/?",
+          "options": [
+            "book",
+            "books",
+            "cup",
+            "map"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2",
+          "explainVi": "Từ 'cat' có âm cuối /t/ rõ ràng.",
+          "type": "mcq",
+          "q": "Từ nào bạn nghe có âm cuối /t/?",
+          "options": [
+            "cats",
+            "desk",
+            "cat",
+            "cups"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e3",
+          "explainVi": "Câu 'My cats sleep.' có âm cuối /s/ ở từ 'cats'.",
+          "type": "mcq",
+          "q": "Trong câu cuối cùng, âm cuối nào được nhấn mạnh?",
+          "options": [
+            "/t/",
+            "/k/",
+            "/s/",
+            "/p/"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Đọc rõ âm cuối trong các từ và câu sau: book, cat, desk, books, cats, desks. I have three books. My cats sleep on desks.",
+      "sampleAnswer": "book, cat, desk, books, cats, desks. I have three books. My cats sleep on desks.",
+      "checklist": [
+        "Đọc rõ âm /k/ trong 'book', 'desk'",
+        "Đọc rõ âm /t/ trong 'cat'",
+        "Đọc rõ âm /s/ trong 'books', 'cats', 'desks'",
+        "Không nuốt âm cuối"
+      ]
+    },
+    {
+      "id": "b6-write",
+      "type": "write",
+      "promptText": "Viết 3 câu đơn giản sử dụng các danh từ số nhiều đã học (books, cats, cups, maps, desks, hats, bikes).",
+      "minWords": 9,
+      "checklist": [
+        "Sử dụng ít nhất 3 danh từ số nhiều",
+        "Viết đúng chính tả",
+        "Có dấu chấm cuối câu"
+      ]
+    },
+    {
+      "id": "b7-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e4",
+          "explainVi": "Âm cuối /t/ thường bị bỏ qua bởi người Việt. Cần đọc rõ âm này.",
+          "type": "mcq",
+          "q": "Từ nào có âm cuối /t/?",
+          "options": [
+            "book",
+            "cup",
+            "cat",
+            "map"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e5",
+          "explainVi": "Để nói 'nhiều quyển sách', ta thêm 's' vào 'book'.",
+          "type": "fill_blank",
+          "q": "I have many ___ for school. (sách)",
+          "answer": "books",
+          "acceptAlso": []
+        },
+        {
+          "id": "e6",
+          "explainVi": "Các danh từ số nhiều thường được tạo bằng cách thêm -s hoặc -es.",
+          "type": "tfng",
+          "statement": "You always add '-es' to a noun to make it plural.",
+          "answer": "F"
+        },
+        {
+          "id": "e7",
+          "explainVi": "Sắp xếp lại các từ để tạo thành câu có nghĩa.",
+          "type": "reorder",
+          "words": [
+            "three",
+            "have",
+            "I",
+            "cats"
+          ],
+          "answer": "I have three cats"
+        },
+        {
+          "id": "e8",
+          "explainVi": "Nghe kỹ và viết lại câu, chú ý đến âm cuối.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d6/6-dictation-e8.mp3",
+          "answer": "My desks are new."
+        }
+      ]
+    },
+    {
+      "id": "b8-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hôm nay, hãy chọn 5 từ tiếng Anh bất kỳ mà bạn biết (có âm cuối /s/, /t/, hoặc /k/) và đọc to chúng, đảm bảo âm cuối được phát âm rõ ràng. Nếu được, hãy ghi âm lại và tự nghe để kiểm tra."
+    }
+  ]
+}

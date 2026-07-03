@@ -1,0 +1,280 @@
+{
+  "id": "l1-d7",
+  "levelId": 1,
+  "dayNumber": 7,
+  "title": "Một ngày của tôi",
+  "objectiveVi": "Kể các việc làm hằng ngày và dùng động từ thường nhật",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Để nói về các hoạt động bạn làm hằng ngày, chúng ta dùng Thì Hiện tại đơn (Present Simple). Với 'I' (tôi) và 'You' (bạn), động từ sẽ giữ nguyên dạng gốc.",
+      "contentEn": "To talk about your daily activities, we use the Present Simple tense. With 'I' and 'You', the verb stays in its base form.",
+      "examples": [
+        {
+          "en": "I get up early.",
+          "vi": "Tôi thức dậy sớm."
+        },
+        {
+          "en": "You eat lunch at 12.",
+          "vi": "Bạn ăn trưa lúc 12 giờ."
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "get up",
+          "ipa": "/ɡɛt ʌp/",
+          "meaningVi": "thức dậy",
+          "meaningEnSimple": "to wake up and leave bed",
+          "collocations": [
+            "get up early",
+            "get up late"
+          ],
+          "example": "I get up at 6 AM.",
+          "audioFile": "/audio/l1-d7/1-vocab-get-up.mp3"
+        },
+        {
+          "word": "have breakfast",
+          "ipa": "/hæv ˈbrɛkfəst/",
+          "meaningVi": "ăn sáng",
+          "meaningEnSimple": "to eat the first meal of the day",
+          "collocations": [
+            "have a big breakfast"
+          ],
+          "example": "You have breakfast at 7 AM.",
+          "audioFile": "/audio/l1-d7/1-vocab-have-breakfast.mp3"
+        },
+        {
+          "word": "go to work",
+          "ipa": "/ɡoʊ tu wɜːrk/",
+          "meaningVi": "đi làm",
+          "meaningEnSimple": "to travel to your job",
+          "collocations": [
+            "go to work by bus"
+          ],
+          "example": "I go to work at 8 AM.",
+          "audioFile": "/audio/l1-d7/1-vocab-go-to-work.mp3"
+        },
+        {
+          "word": "eat lunch",
+          "ipa": "/iːt lʌntʃ/",
+          "meaningVi": "ăn trưa",
+          "meaningEnSimple": "to eat the midday meal",
+          "collocations": [
+            "eat lunch together"
+          ],
+          "example": "You eat lunch at 12 PM.",
+          "audioFile": "/audio/l1-d7/1-vocab-eat-lunch.mp3"
+        },
+        {
+          "word": "go home",
+          "ipa": "/ɡoʊ hoʊm/",
+          "meaningVi": "về nhà",
+          "meaningEnSimple": "to return to your house",
+          "collocations": [
+            "go home early"
+          ],
+          "example": "I go home at 5 PM.",
+          "audioFile": "/audio/l1-d7/1-vocab-go-home.mp3"
+        },
+        {
+          "word": "have dinner",
+          "ipa": "/hæv ˈdɪnər/",
+          "meaningVi": "ăn tối",
+          "meaningEnSimple": "to eat the main meal of the day",
+          "collocations": [
+            "have dinner with family"
+          ],
+          "example": "You have dinner at 7 PM.",
+          "audioFile": "/audio/l1-d7/1-vocab-have-dinner.mp3"
+        },
+        {
+          "word": "sleep",
+          "ipa": "/sliːp/",
+          "meaningVi": "ngủ",
+          "meaningEnSimple": "to rest your body and mind in bed",
+          "collocations": [
+            "sleep well",
+            "go to sleep"
+          ],
+          "example": "I sleep at 10 PM.",
+          "audioFile": "/audio/l1-d7/1-vocab-sleep.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-pronunciation",
+      "type": "theory",
+      "contentVi": "Âm /ɜː/ là một âm nguyên âm dài, thường gặp trong các từ như 'work', 'first', 'girl', 'bird'. Khi phát âm, miệng bạn hơi mở, lưỡi đưa về giữa và hơi nâng lên, kéo dài âm ra. Hãy chú ý để không nhầm với âm 'ơ' của tiếng Việt.",
+      "contentEn": "The sound /ɜː/ is a long vowel sound, common in words like 'work', 'first', 'girl', 'bird'. To pronounce it, open your mouth slightly, place your tongue in the middle, slightly raised, and prolong the sound.",
+      "examples": [
+        {
+          "en": "work /wɜːrk/",
+          "vi": "làm việc"
+        },
+        {
+          "en": "first /fɜːrst/",
+          "vi": "đầu tiên"
+        },
+        {
+          "en": "bird /bɜːrd/",
+          "vi": "con chim"
+        }
+      ]
+    },
+    {
+      "id": "b4-grammar",
+      "type": "grammar",
+      "title": "Present Simple với I / You",
+      "formula": "I / You + Verb (base form)",
+      "explanationVi": "Thì hiện tại đơn dùng để diễn tả thói quen, sự thật hoặc các hoạt động lặp đi lặp lại. Với chủ ngữ 'I' (tôi) và 'You' (bạn), động từ luôn giữ nguyên dạng gốc, không thêm 's' hay 'es'.",
+      "examples": [
+        {
+          "en": "I eat breakfast.",
+          "vi": "Tôi ăn sáng."
+        },
+        {
+          "en": "You go to work.",
+          "vi": "Bạn đi làm."
+        },
+        {
+          "en": "I sleep early.",
+          "vi": "Tôi ngủ sớm."
+        }
+      ]
+    },
+    {
+      "id": "b5-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d7/4-listen.mp3",
+      "transcript": "1. I get up at 6 AM. 2. You have breakfast. 3. I go to work. 4. You eat lunch. 5. I go home. 6. You sleep at 10 PM.",
+      "exercises": [
+        {
+          "id": "e1",
+          "explainVi": "Câu đầu tiên nói về việc thức dậy.",
+          "type": "mcq",
+          "q": "Người nói làm gì lúc 6 giờ sáng?",
+          "options": [
+            "ăn sáng",
+            "thức dậy",
+            "đi làm",
+            "ngủ"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2",
+          "explainVi": "Từ khóa là 'go to work'.",
+          "type": "mcq",
+          "q": "Câu nào nói về việc đi làm?",
+          "options": [
+            "I get up at 6 AM.",
+            "You have breakfast.",
+            "I go to work.",
+            "You eat lunch."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e3",
+          "explainVi": "Câu cuối cùng nói về giờ đi ngủ của bạn.",
+          "type": "mcq",
+          "q": "Bạn ngủ lúc mấy giờ?",
+          "options": [
+            "6 AM",
+            "7 AM",
+            "5 PM",
+            "10 PM"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "b6-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Hãy kể 3 hoạt động hằng ngày của bạn, bắt đầu bằng 'I'. Ví dụ: 'I get up at 6 AM. I eat breakfast. I go to work.'",
+      "sampleAnswer": "I get up at 6 AM. I have breakfast. I go to work.",
+      "checklist": [
+        "Sử dụng đúng 'I' + động từ nguyên mẫu",
+        "Phát âm rõ ràng các từ vựng đã học",
+        "Cố gắng nói trôi chảy"
+      ]
+    },
+    {
+      "id": "b7-write",
+      "type": "write",
+      "promptText": "Viết 3 câu mô tả những gì bạn làm vào buổi sáng, buổi trưa và buổi tối.",
+      "minWords": 9,
+      "checklist": [
+        "Mỗi câu dùng 'I' làm chủ ngữ",
+        "Sử dụng động từ đúng dạng",
+        "Có dấu chấm cuối câu và viết hoa đầu câu"
+      ]
+    },
+    {
+      "id": "b8-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e4",
+          "explainVi": "'Get up' nghĩa là thức dậy, là hoạt động buổi sáng.",
+          "type": "mcq",
+          "q": "Hoạt động nào thường diễn ra vào buổi sáng?",
+          "options": [
+            "eat dinner",
+            "sleep",
+            "get up",
+            "go home"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "e5",
+          "explainVi": "Để nói về việc đi làm, ta dùng 'go to work'.",
+          "type": "fill_blank",
+          "q": "I ___ to work at 8 AM.",
+          "answer": "go",
+          "acceptAlso": []
+        },
+        {
+          "id": "e6",
+          "explainVi": "Sắp xếp đúng thứ tự: Chủ ngữ (I) + Động từ (eat) + Bổ ngữ (lunch at 12).",
+          "type": "reorder",
+          "words": [
+            "lunch",
+            "at",
+            "I",
+            "eat",
+            "12"
+          ],
+          "answer": "I eat lunch at 12"
+        },
+        {
+          "id": "e7",
+          "explainVi": "'You sleep early' nghĩa là bạn ngủ sớm, không phải thức dậy muộn.",
+          "type": "tfng",
+          "statement": "'You sleep early' means you wake up late.",
+          "answer": "F"
+        },
+        {
+          "id": "e8",
+          "explainVi": "Nghe và chép lại chính xác câu nói về hoạt động hằng ngày.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d7/7-dictation-e8.mp3",
+          "answer": "I have dinner at 7 PM."
+        }
+      ]
+    },
+    {
+      "id": "b9-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hôm nay, hãy nghĩ về 3 hoạt động bạn làm hằng ngày. Cố gắng nói to 3 câu đó bằng tiếng Anh, ví dụ: 'I get up at 7 AM', 'I go to work', 'I sleep at 10 PM'. Bạn có thể tự nói trước gương hoặc với một người bạn."
+    }
+  ]
+}

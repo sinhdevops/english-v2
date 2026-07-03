@@ -60,6 +60,60 @@
     "rate": "-15%"
   },
   {
+    "file": "l1-d10/1-vocab-cat.mp3",
+    "text": "cat",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/1-vocab-dog.mp3",
+    "text": "dog",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/1-vocab-go.mp3",
+    "text": "go",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/1-vocab-house.mp3",
+    "text": "house",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/1-vocab-like.mp3",
+    "text": "like",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/1-vocab-student.mp3",
+    "text": "student",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/1-vocab-teacher.mp3",
+    "text": "teacher",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/3-listen.mp3",
+    "text": "Hello, my name is Linh. I am a student. There is a small dog in my house. I like dogs. My teacher is very kind. She goes to school every day.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d10/6-dictation-e5-quiz.mp3",
+    "text": "My name is John. I am a teacher.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
     "file": "l1-d2/1-vocab-big.mp3",
     "text": "big",
     "voice": "en-US-AriaNeural",
@@ -146,6 +200,324 @@
   {
     "file": "l1-d3/7-dictation-e7.mp3",
     "text": "I am ten years old.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/1-vocab-brother.mp3",
+    "text": "brother",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/1-vocab-family.mp3",
+    "text": "family",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/1-vocab-father.mp3",
+    "text": "father",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/1-vocab-mother.mp3",
+    "text": "mother",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/1-vocab-parents.mp3",
+    "text": "parents",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/1-vocab-sister.mp3",
+    "text": "sister",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/3-listen.mp3",
+    "text": "1. This is my mother. 2. This is my father. 3. These are my sisters. 4. This is my family.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d4/6-dictation-e8.mp3",
+    "text": "These are my parents.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-book.mp3",
+    "text": "book",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-chair.mp3",
+    "text": "chair",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-door.mp3",
+    "text": "door",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-phone.mp3",
+    "text": "phone",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-room.mp3",
+    "text": "room",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-table.mp3",
+    "text": "table",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/1-vocab-window.mp3",
+    "text": "window",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/4-listen.mp3",
+    "text": "1. There is a table. 2. There are two chairs. 3. Is there a phone? 4. Yes, there is a phone. 5. There is a door and a window.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d5/7-dictation-e8.mp3",
+    "text": "There is a phone and a book.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-bikes.mp3",
+    "text": "bikes",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-books.mp3",
+    "text": "books",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-cats.mp3",
+    "text": "cats",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-cups.mp3",
+    "text": "cups",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-desks.mp3",
+    "text": "desks",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-hats.mp3",
+    "text": "hats",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/1-vocab-maps.mp3",
+    "text": "maps",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/3-listen.mp3",
+    "text": "1. books 2. cat 3. maps 4. desk 5. I like hats. 6. My cats sleep.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d6/6-dictation-e8.mp3",
+    "text": "My desks are new.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-eat-lunch.mp3",
+    "text": "eat lunch",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-get-up.mp3",
+    "text": "get up",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-go-home.mp3",
+    "text": "go home",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-go-to-work.mp3",
+    "text": "go to work",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-have-breakfast.mp3",
+    "text": "have breakfast",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-have-dinner.mp3",
+    "text": "have dinner",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/1-vocab-sleep.mp3",
+    "text": "sleep",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/4-listen.mp3",
+    "text": "1. I get up at 6 AM. 2. You have breakfast. 3. I go to work. 4. You eat lunch. 5. I go home. 6. You sleep at 10 PM.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d7/7-dictation-e8.mp3",
+    "text": "I have dinner at 7 PM.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/1-vocab-goes.mp3",
+    "text": "goes",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/1-vocab-likes.mp3",
+    "text": "likes",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/1-vocab-plays.mp3",
+    "text": "plays",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/1-vocab-reads.mp3",
+    "text": "reads",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/1-vocab-watches.mp3",
+    "text": "watches",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/1-vocab-works.mp3",
+    "text": "works",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/3-listen.mp3",
+    "text": "1. He works at a bank. 2. She watches TV at night. 3. He goes to the gym.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d8/6-dictation-e5-quiz.mp3",
+    "text": "My brother plays football.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-coffee.mp3",
+    "text": "coffee",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-hate.mp3",
+    "text": "hate",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-like.mp3",
+    "text": "like",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-love.mp3",
+    "text": "love",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-music.mp3",
+    "text": "music",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-read.mp3",
+    "text": "read",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-sport.mp3",
+    "text": "sport",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/1-vocab-tea.mp3",
+    "text": "tea",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/3-listen.mp3",
+    "text": "1. I like coffee. 2. She doesn't like sport. 3. We love music. 4. He doesn't read books.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d9/6-dictation-e8.mp3",
+    "text": "He doesn't like coffee.",
     "voice": "en-US-AriaNeural",
     "rate": "-15%"
   }

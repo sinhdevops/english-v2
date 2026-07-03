@@ -15,7 +15,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import { execSync } from "node:child_process";
 import { CurriculumSchema, LessonSchema, type CurriculumEntry, type Lesson } from "../src/types/content";
 import { AI_REGISTRY } from "../src/lib/ai/registry";
 import { callGemini } from "../src/lib/ai";
@@ -26,9 +26,11 @@ const CURRICULUM_DIR = path.join(REPO_ROOT, "content", "curriculum");
 const LESSONS_DIR = path.join(REPO_ROOT, "content", "lessons");
 const REJECTED_DIR = path.join(REPO_ROOT, "content", "_rejected");
 
-// Gemini 2.5 Pro list price (USD / 1M tokens) for a rough estimate only.
-const PRICE_INPUT_PER_M = 1.25;
-const PRICE_OUTPUT_PER_M = 10;
+// Gemini 2.5 Flash list price (USD / 1M tokens) for a rough estimate only —
+// the SMART tier runs on flash for a free/near-free setup (pro is not on the
+// free tier). Adjust if you switch AI_MODEL_SMART to a billed pro model.
+const PRICE_INPUT_PER_M = 0.3;
+const PRICE_OUTPUT_PER_M = 2.5;
 // We only get a combined totalTokenCount back, so assume a 70/30 in/out split.
 const BLENDED_PRICE_PER_M = 0.7 * PRICE_INPUT_PER_M + 0.3 * PRICE_OUTPUT_PER_M;
 
@@ -151,10 +153,9 @@ async function main() {
   const ok = outcomes.filter((o) => o.status === "ok");
   if (ok.length > 0) {
     console.log("\nRebuilding audio manifest for new lessons…");
-    execFileSync("pnpm", ["exec", "tsx", "scripts/extract-audio-manifest.ts"], {
+    execSync("pnpm exec tsx scripts/extract-audio-manifest.ts", {
       cwd: REPO_ROOT,
       stdio: "inherit",
-      shell: process.platform === "win32",
     });
   }
 
@@ -163,7 +164,7 @@ async function main() {
   console.log("\n=== Batch report ===");
   console.log(`  generated: ${ok.length}, rejected: ${outcomes.filter((o) => o.status === "rejected").length}`);
   console.log(`  total tokens: ${totalTokens}`);
-  console.log(`  est. cost: ~$${estCost.toFixed(4)} (Gemini 2.5 Pro, ~70/30 in/out assumption)`);
+  console.log(`  est. cost: ~$${estCost.toFixed(4)} (${serverEnv.AI_MODEL_SMART}, ~70/30 in/out assumption)`);
 }
 
 main().catch((error: unknown) => {

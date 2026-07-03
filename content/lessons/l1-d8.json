@@ -1,0 +1,238 @@
+{
+  "id": "l1-d8",
+  "levelId": 1,
+  "dayNumber": 8,
+  "title": "Anh ấy, cô ấy làm gì",
+  "objectiveVi": "Chia động từ ngôi thứ 3 số ít và mô tả thói quen của người khác",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Khi nói về thói quen hay sự thật của người khác (anh ấy/cô ấy/nó), chúng ta thêm 's' hoặc 'es' vào cuối động từ. Đây là thì Hiện tại Đơn (Present Simple) với ngôi thứ 3 số ít (He, She, It).",
+      "contentEn": "When we talk about the habits or facts of another person (he/she/it), we add 's' or 'es' to the end of the verb. This is the Present Simple tense for the third person singular (He, She, It).",
+      "examples": [
+        {
+          "en": "He works every day.",
+          "vi": "Anh ấy làm việc mỗi ngày."
+        },
+        {
+          "en": "She watches TV.",
+          "vi": "Cô ấy xem TV."
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "works",
+          "ipa": "/wɜːrks/",
+          "meaningVi": "làm việc (anh ấy/cô ấy)",
+          "meaningEnSimple": "does a job (he/she)",
+          "collocations": [
+            "he works",
+            "she works hard"
+          ],
+          "example": "He works in a big office.",
+          "audioFile": "/audio/l1-d8/1-vocab-works.mp3"
+        },
+        {
+          "word": "plays",
+          "ipa": "/pleɪz/",
+          "meaningVi": "chơi (anh ấy/cô ấy)",
+          "meaningEnSimple": "takes part in a game (he/she)",
+          "collocations": [
+            "she plays football",
+            "he plays games"
+          ],
+          "example": "She plays tennis on Saturdays.",
+          "audioFile": "/audio/l1-d8/1-vocab-plays.mp3"
+        },
+        {
+          "word": "watches",
+          "ipa": "/wɒtʃɪz/",
+          "meaningVi": "xem (anh ấy/cô ấy)",
+          "meaningEnSimple": "looks at (he/she)",
+          "collocations": [
+            "he watches TV",
+            "she watches movies"
+          ],
+          "example": "He watches the news every night.",
+          "audioFile": "/audio/l1-d8/1-vocab-watches.mp3"
+        },
+        {
+          "word": "goes",
+          "ipa": "/ɡoʊz/",
+          "meaningVi": "đi (anh ấy/cô ấy)",
+          "meaningEnSimple": "moves from one place to another (he/she)",
+          "collocations": [
+            "she goes to school",
+            "he goes home"
+          ],
+          "example": "She goes to bed early.",
+          "audioFile": "/audio/l1-d8/1-vocab-goes.mp3"
+        },
+        {
+          "word": "likes",
+          "ipa": "/laɪks/",
+          "meaningVi": "thích (anh ấy/cô ấy)",
+          "meaningEnSimple": "finds pleasant (he/she)",
+          "collocations": [
+            "he likes coffee",
+            "she likes music"
+          ],
+          "example": "He likes to read books.",
+          "audioFile": "/audio/l1-d8/1-vocab-likes.mp3"
+        },
+        {
+          "word": "reads",
+          "ipa": "/riːdz/",
+          "meaningVi": "đọc (anh ấy/cô ấy)",
+          "meaningEnSimple": "looks at and understands written words (he/she)",
+          "collocations": [
+            "she reads a book",
+            "he reads newspapers"
+          ],
+          "example": "She reads before sleeping.",
+          "audioFile": "/audio/l1-d8/1-vocab-reads.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "Present Simple ngôi 3 số ít: V + s/es",
+      "formula": "He/She/It + Verb + s/es + Object/Complement",
+      "explanationVi": "Thêm 's' vào đa số động từ (works, plays, likes). Thêm 'es' vào động từ tận cùng bằng -ch, -sh, -s, -x, -z, -o (watches, goes). Đây là để nói về thói quen hoặc sự thật.",
+      "examples": [
+        {
+          "en": "He lives in Hanoi.",
+          "vi": "Anh ấy sống ở Hà Nội."
+        },
+        {
+          "en": "She studies English.",
+          "vi": "Cô ấy học tiếng Anh."
+        },
+        {
+          "en": "It rains often here.",
+          "vi": "Ở đây trời mưa thường xuyên."
+        }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d8/3-listen.mp3",
+      "transcript": "1. He works at a bank. 2. She watches TV at night. 3. He goes to the gym.",
+      "exercises": [
+        {
+          "id": "e1-listen",
+          "explainVi": "Người nói dùng 'works' (thêm s) khi nói về 'he'.",
+          "type": "mcq",
+          "q": "Anh ấy làm việc ở đâu?",
+          "options": [
+            "at school",
+            "at a bank",
+            "at home",
+            "at a cafe"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2-listen",
+          "explainVi": "Người nói dùng 'watches' (thêm es) khi nói về 'she'.",
+          "type": "mcq",
+          "q": "Cô ấy làm gì vào buổi tối?",
+          "options": [
+            "reads a book",
+            "listens to music",
+            "watches TV",
+            "cooks dinner"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Đọc lại các câu sau: 1. He works from home. 2. She watches movies. 3. My friend likes coffee.",
+      "sampleAnswer": "He works from home. She watches movies. My friend likes coffee.",
+      "checklist": [
+        "Phát âm rõ âm /s/, /z/, /ɪz/ cuối động từ",
+        "Luyện ngữ điệu xuống ở cuối câu khẳng định"
+      ]
+    },
+    {
+      "id": "b6-write",
+      "type": "write",
+      "promptText": "Viết 3 câu mô tả thói quen của một người bạn hoặc người thân (He/She...). Dùng các động từ như work, play, watch, go, like, read.",
+      "minWords": 10,
+      "checklist": [
+        "Sử dụng đúng 's' hoặc 'es' sau động từ",
+        "Mỗi câu mô tả một thói quen khác nhau",
+        "Viết hoa chữ cái đầu câu và có dấu chấm cuối câu"
+      ]
+    },
+    {
+      "id": "b7-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e1-quiz",
+          "explainVi": "Với 'she', động từ 'eat' phải thêm 's'.",
+          "type": "mcq",
+          "q": "Chọn từ đúng để hoàn thành câu: She ___ breakfast every morning.",
+          "options": [
+            "eat",
+            "eats",
+            "eating",
+            "ate"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e2-quiz",
+          "explainVi": "Động từ 'go' tận cùng bằng 'o' nên thêm 'es' khi dùng với 'he'.",
+          "type": "fill_blank",
+          "q": "He often ___ to the park on Sundays. (đi)",
+          "answer": "goes",
+          "acceptAlso": []
+        },
+        {
+          "id": "e3-quiz",
+          "explainVi": "Thứ tự từ đúng là Chủ ngữ + Động từ (thêm s/es) + Tân ngữ/Bổ ngữ.",
+          "type": "reorder",
+          "words": [
+            "music",
+            "listens",
+            "to",
+            "She"
+          ],
+          "answer": "She listens to music"
+        },
+        {
+          "id": "e4-quiz",
+          "explainVi": "Quy tắc thêm 's/es' chỉ áp dụng cho ngôi thứ 3 số ít (he, she, it).",
+          "type": "tfng",
+          "statement": "You add 's' or 'es' to verbs for 'I' and 'You' in Present Simple.",
+          "answer": "F"
+        },
+        {
+          "id": "e5-quiz",
+          "explainVi": "Nghe và chép lại chính xác câu.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d8/6-dictation-e5-quiz.mp3",
+          "answer": "My brother plays football."
+        }
+      ]
+    },
+    {
+      "id": "b8-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hãy kể cho ai đó nghe (hoặc tự nói trước gương) về 2 thói quen của một người thân (ví dụ: 'My mom cooks dinner every day.' hoặc 'My dad watches TV at night.')."
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "l1-d5",
+  "levelId": 1,
+  "dayNumber": 5,
+  "title": "Đồ vật trong phòng",
+  "objectiveVi": "Gọi tên đồ vật quen thuộc; Mô tả có gì trong phòng",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Hôm nay chúng ta sẽ học cách gọi tên các đồ vật cơ bản trong phòng và cách nói 'có cái gì đó' bằng cấu trúc 'There is/are'. Chú ý cách dùng 'a' và 'an' trước danh từ.",
+      "contentEn": "We will learn to name common objects in a room and use 'There is / There are' to describe what's in a room. Pay attention to 'a' and 'an'.",
+      "examples": [
+        {
+          "en": "There is a table.",
+          "vi": "Có một cái bàn."
+        },
+        {
+          "en": "There are two chairs.",
+          "vi": "Có hai cái ghế."
+        }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "table",
+          "ipa": "/ˈteɪbl/",
+          "meaningVi": "cái bàn",
+          "meaningEnSimple": "a piece of furniture with a flat top and one or more legs, used for eating, working, etc.",
+          "collocations": [
+            "dining table",
+            "on the table"
+          ],
+          "example": "There is a table in my room.",
+          "audioFile": "/audio/l1-d5/1-vocab-table.mp3"
+        },
+        {
+          "word": "chair",
+          "ipa": "/ʧɛər/",
+          "meaningVi": "cái ghế",
+          "meaningEnSimple": "a seat for one person, with a back and four legs",
+          "collocations": [
+            "sit on a chair",
+            "armchair"
+          ],
+          "example": "I have one chair.",
+          "audioFile": "/audio/l1-d5/1-vocab-chair.mp3"
+        },
+        {
+          "word": "phone",
+          "ipa": "/foʊn/",
+          "meaningVi": "điện thoại",
+          "meaningEnSimple": "a device used for talking to someone who is in another place",
+          "collocations": [
+            "my phone",
+            "on the phone"
+          ],
+          "example": "My phone is on the table.",
+          "audioFile": "/audio/l1-d5/1-vocab-phone.mp3"
+        },
+        {
+          "word": "book",
+          "ipa": "/bʊk/",
+          "meaningVi": "sách",
+          "meaningEnSimple": "a written or printed work consisting of pages glued or sewn together along one side and bound in covers",
+          "collocations": [
+            "read a book",
+            "book store"
+          ],
+          "example": "There is a book on the chair.",
+          "audioFile": "/audio/l1-d5/1-vocab-book.mp3"
+        },
+        {
+          "word": "door",
+          "ipa": "/dɔːr/",
+          "meaningVi": "cái cửa",
+          "meaningEnSimple": "a movable barrier at the entrance to a building or room",
+          "collocations": [
+            "open the door",
+            "next door"
+          ],
+          "example": "The door is brown.",
+          "audioFile": "/audio/l1-d5/1-vocab-door.mp3"
+        },
+        {
+          "word": "window",
+          "ipa": "/ˈwɪndoʊ/",
+          "meaningVi": "cửa sổ",
+          "meaningEnSimple": "an opening in the wall or roof of a building that is fitted with glass or other transparent material in a frame to admit light or air and allow people to see out",
+          "collocations": [
+            "open the window",
+            "window shopping"
+          ],
+          "example": "There is a big window.",
+          "audioFile": "/audio/l1-d5/1-vocab-window.mp3"
+        },
+        {
+          "word": "room",
+          "ipa": "/ruːm/",
+          "meaningVi": "căn phòng",
+          "meaningEnSimple": "a part of a building enclosed by walls, floor, and ceiling",
+          "collocations": [
+            "living room",
+            "bedroom"
+          ],
+          "example": "My room is small.",
+          "audioFile": "/audio/l1-d5/1-vocab-room.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "There is / There are + a/an",
+      "formula": "There is + a/an + singular noun.\nThere are + plural noun.",
+      "explanationVi": "Dùng 'There is' khi nói về MỘT vật (số ít). Dùng 'There are' khi nói về NHIỀU vật (số nhiều). Dùng 'a' trước phụ âm (ví dụ: a table, a chair). Dùng 'an' trước nguyên âm (ví dụ: an apple, an orange).",
+      "examples": [
+        {
+          "en": "There is a book.",
+          "vi": "Có một quyển sách."
+        },
+        {
+          "en": "There are three books.",
+          "vi": "Có ba quyển sách."
+        },
+        {
+          "en": "There is an apple.",
+          "vi": "Có một quả táo."
+        }
+      ]
+    },
+    {
+      "id": "b4-pronunciation",
+      "type": "theory",
+      "contentVi": "Mạo từ 'a' được đọc là /ə/ (âm ơ nhẹ) và 'an' là /ən/. Khi nói nhanh, chúng thường được giảm âm và nối với từ sau.",
+      "contentEn": "The indefinite article 'a' is pronounced /ə/ (schwa) and 'an' is /ən/. In fast speech, they are often reduced and linked to the following word.",
+      "examples": [
+        {
+          "en": "a book /ə bʊk/",
+          "vi": "một quyển sách"
+        },
+        {
+          "en": "an apple /ən ˈæpl/",
+          "vi": "một quả táo"
+        }
+      ]
+    },
+    {
+      "id": "b5-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d5/4-listen.mp3",
+      "transcript": "1. There is a table. 2. There are two chairs. 3. Is there a phone? 4. Yes, there is a phone. 5. There is a door and a window.",
+      "exercises": [
+        {
+          "id": "e1",
+          "explainVi": "Câu đầu tiên mô tả có một cái bàn.",
+          "type": "mcq",
+          "q": "Có bao nhiêu cái bàn trong câu số 1?",
+          "options": [
+            "Một",
+            "Hai",
+            "Ba",
+            "Không có"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "e2",
+          "explainVi": "Câu số 2 nói 'two chairs'.",
+          "type": "mcq",
+          "q": "Có bao nhiêu cái ghế trong câu số 2?",
+          "options": [
+            "Một",
+            "Hai",
+            "Ba",
+            "Bốn"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e3",
+          "explainVi": "Câu hỏi 'Is there a phone?' và câu trả lời 'Yes, there is a phone.'.",
+          "type": "mcq",
+          "q": "Có điện thoại không?",
+          "options": [
+            "Có",
+            "Không",
+            "Không rõ",
+            "Không được nhắc đến"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "b6-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Describe your room: 'There is a ___. There are two ___. My room has a ___.'",
+      "sampleAnswer": "There is a table. There are two chairs. My room has a window.",
+      "checklist": [
+        "Sử dụng 'a' và 'an' đúng cách",
+        "Phát âm rõ ràng các đồ vật",
+        "Ngữ điệu tự nhiên, không đọc rời rạc"
+      ]
+    },
+    {
+      "id": "b7-write",
+      "type": "write",
+      "promptText": "Viết 3-4 câu mô tả những đồ vật có trong phòng bạn. Sử dụng 'There is' hoặc 'There are'.",
+      "minWords": 15,
+      "checklist": [
+        "Sử dụng 'There is' cho danh từ số ít",
+        "Sử dụng 'There are' cho danh từ số nhiều",
+        "Viết đúng chính tả các từ vựng đã học",
+        "Có dấu chấm cuối câu"
+      ]
+    },
+    {
+      "id": "b8-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e4",
+          "explainVi": "'Table' là danh từ số ít, bắt đầu bằng phụ âm nên dùng 'a'.",
+          "type": "mcq",
+          "q": "Chọn từ đúng để điền vào chỗ trống: There is ___ table in my room.",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "is"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "e5",
+          "explainVi": "'Chairs' là danh từ số nhiều, nên dùng 'There are'.",
+          "type": "fill_blank",
+          "q": "___ are three chairs here.",
+          "answer": "There",
+          "acceptAlso": []
+        },
+        {
+          "id": "e6",
+          "explainVi": "Thứ tự đúng là There is a book.",
+          "type": "reorder",
+          "words": [
+            "a",
+            "is",
+            "book",
+            "There"
+          ],
+          "answer": "There is a book"
+        },
+        {
+          "id": "e7",
+          "explainVi": "'Window' bắt đầu bằng phụ âm /w/, nên dùng 'a window', không phải 'an window'.",
+          "type": "tfng",
+          "statement": "We say 'an window' because 'window' starts with a vowel sound.",
+          "answer": "F"
+        },
+        {
+          "id": "e8",
+          "explainVi": "Nghe và chép lại câu chính xác.",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d5/7-dictation-e8.mp3",
+          "answer": "There is a phone and a book."
+        }
+      ]
+    },
+    {
+      "id": "b9-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hãy nhìn quanh phòng bạn và nói to tên 3-4 đồ vật bằng tiếng Anh. Tập dùng 'There is a/an...' hoặc 'There are...' để mô tả chúng."
+    }
+  ]
+}
