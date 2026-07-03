@@ -20,7 +20,14 @@ export interface Database {
         { id: number; name: string; description: string; order_num: number; unlock_criteria?: Json }
       >;
       lessons: Table<
-        { id: string; level_id: number; day_number: number; title: string; type: string; content: Json },
+        {
+          id: string;
+          level_id: number;
+          day_number: number;
+          title: string;
+          type: string;
+          content: Json;
+        },
         {
           id: string;
           level_id: number;
@@ -75,7 +82,14 @@ export interface Database {
         }
       >;
       exercises: Table<
-        { id: string; lesson_id: string; type: string; question: Json; answer: Json; skill: string },
+        {
+          id: string;
+          lesson_id: string;
+          type: string;
+          question: Json;
+          answer: Json;
+          skill: string;
+        },
         { id: string; lesson_id: string; type: string; question: Json; answer: Json; skill: string }
       >;
       user_profiles: Table<
@@ -259,7 +273,14 @@ export interface Database {
         { user_id: string; current?: number; longest?: number; last_active_date?: string | null }
       >;
       progress_logs: Table<
-        { id: string; user_id: string; event: string; value: number | null; meta: Json | null; created_at: string },
+        {
+          id: string;
+          user_id: string;
+          event: string;
+          value: number | null;
+          meta: Json | null;
+          created_at: string;
+        },
         {
           id?: string;
           user_id: string;

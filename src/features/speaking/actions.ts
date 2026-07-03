@@ -84,7 +84,8 @@ export async function gradeSpeaking(
       .eq("user_id", userId)
       .maybeSingle();
     if (fetchError) throw new AppError("DB_ERROR", fetchError.message);
-    if (!attempt) throw new AppError("NOT_FOUND", `Speaking attempt "${parsedAttemptId}" not found`);
+    if (!attempt)
+      throw new AppError("NOT_FOUND", `Speaking attempt "${parsedAttemptId}" not found`);
 
     const store = createSupabaseAiCacheStore(supabase);
     const aiResult = await callAI(

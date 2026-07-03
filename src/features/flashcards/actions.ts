@@ -4,7 +4,11 @@ import { z } from "zod";
 import { createClient, getCurrentUserId } from "@/lib/supabase/server";
 import { AppError, toResultAsync, type Result } from "@/lib/errors";
 import { vnDateString } from "@/lib/datetime";
-import { DEFAULT_EASE, reviewFlashcard as computeNextReview, type ReviewRating } from "@/features/flashcards/sm2";
+import {
+  DEFAULT_EASE,
+  reviewFlashcard as computeNextReview,
+  type ReviewRating,
+} from "@/features/flashcards/sm2";
 
 export interface DueFlashcard {
   id: string;
@@ -65,7 +69,10 @@ export interface ReviewFlashcardResult {
   dueDate: string;
 }
 
-export async function reviewFlashcard(id: string, rating: ReviewRating): Promise<Result<ReviewFlashcardResult>> {
+export async function reviewFlashcard(
+  id: string,
+  rating: ReviewRating,
+): Promise<Result<ReviewFlashcardResult>> {
   return toResultAsync(async () => {
     const flashcardId = z.string().min(1).parse(id);
     const parsedRating = ReviewRatingSchema.parse(rating);
@@ -115,7 +122,9 @@ export interface CreatedFlashcard {
 }
 
 /** Creates the card and an initial due-today SRS review row, so it shows up in getDueFlashcards() immediately. */
-export async function createFlashcard(data: CreateFlashcardInput): Promise<Result<CreatedFlashcard>> {
+export async function createFlashcard(
+  data: CreateFlashcardInput,
+): Promise<Result<CreatedFlashcard>> {
   return toResultAsync(async () => {
     const input = CreateFlashcardInputSchema.parse(data);
     const supabase = await createClient();

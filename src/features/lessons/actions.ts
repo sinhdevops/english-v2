@@ -62,13 +62,20 @@ export async function getDashboard(): Promise<Result<DashboardData>> {
     }
 
     const level = levelResult.data
-      ? { id: levelResult.data.id, name: levelResult.data.name, orderNum: levelResult.data.order_num }
+      ? {
+          id: levelResult.data.id,
+          name: levelResult.data.name,
+          orderNum: levelResult.data.order_num,
+        }
       : null;
 
     return {
       todayLesson,
       dueFlashcardsCount: dueResult.count ?? 0,
-      streak: { current: streakResult.data?.current ?? 0, longest: streakResult.data?.longest ?? 0 },
+      streak: {
+        current: streakResult.data?.current ?? 0,
+        longest: streakResult.data?.longest ?? 0,
+      },
       level,
     };
   });
@@ -91,7 +98,10 @@ export async function getLesson(id: string): Promise<Result<Lesson>> {
 
     const parsed = LessonSchema.safeParse(data.content);
     if (!parsed.success) {
-      throw new AppError("INVALID_CONTENT", `Lesson "${lessonId}" content failed schema validation`);
+      throw new AppError(
+        "INVALID_CONTENT",
+        `Lesson "${lessonId}" content failed schema validation`,
+      );
     }
 
     return parsed.data;

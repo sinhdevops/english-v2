@@ -33,10 +33,7 @@ const AskTutorInputSchema = z.object({
 export type AskTutorInput = z.infer<typeof AskTutorInputSchema>;
 
 export type AskTutorOutput =
-  | ExplainVocabOutput
-  | VocabExamplesOutput
-  | FixSentenceOutput
-  | GenerateQuizOutput;
+  ExplainVocabOutput | VocabExamplesOutput | FixSentenceOutput | GenerateQuizOutput;
 
 export async function askTutor(input: AskTutorInput): Promise<Result<AskTutorOutput>> {
   return toResultAsync(async () => {
@@ -48,11 +45,23 @@ export async function askTutor(input: AskTutorInput): Promise<Result<AskTutorOut
     const aiResult = await (() => {
       switch (parsed.mode) {
         case "explain":
-          return callAI("explain_vocab", { word: parsed.question, level: parsed.level }, { userId, store });
+          return callAI(
+            "explain_vocab",
+            { word: parsed.question, level: parsed.level },
+            { userId, store },
+          );
         case "example":
-          return callAI("vocab_examples", { word: parsed.question, level: parsed.level }, { userId, store });
+          return callAI(
+            "vocab_examples",
+            { word: parsed.question, level: parsed.level },
+            { userId, store },
+          );
         case "fix":
-          return callAI("fix_sentence", { sentence: parsed.question, level: parsed.level }, { userId, store });
+          return callAI(
+            "fix_sentence",
+            { sentence: parsed.question, level: parsed.level },
+            { userId, store },
+          );
         case "test":
           return callAI("generate_quiz", { lessonSummary: parsed.context }, { userId, store });
       }

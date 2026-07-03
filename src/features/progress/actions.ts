@@ -19,7 +19,9 @@ export interface ProgressLogEntry {
 const RANGE_DAYS: Record<Exclude<ProgressRange, "all">, number> = { "7d": 7, "30d": 30, "90d": 90 };
 
 /** Raw progress_logs rows for the range — aggregation into charts is a UI concern. */
-export async function getProgress(range: ProgressRange = "30d"): Promise<Result<ProgressLogEntry[]>> {
+export async function getProgress(
+  range: ProgressRange = "30d",
+): Promise<Result<ProgressLogEntry[]>> {
   return toResultAsync(async () => {
     const parsedRange = ProgressRangeSchema.parse(range);
     const supabase = await createClient();
@@ -38,14 +40,12 @@ export async function getProgress(range: ProgressRange = "30d"): Promise<Result<
     const { data, error } = await query.order("created_at", { ascending: true });
     if (error) throw new AppError("DB_ERROR", error.message);
 
-    return (data ?? []).map(
-      (row): ProgressLogEntry => ({
-        event: row.event,
-        value: row.value,
-        meta: row.meta,
-        createdAt: row.created_at,
-      }),
-    );
+    return (data ?? []).map((row): ProgressLogEntry => ({
+      event: row.event,
+      value: row.value,
+      meta: row.meta,
+      createdAt: row.created_at,
+    }));
   });
 }
 

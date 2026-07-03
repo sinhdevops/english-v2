@@ -4,7 +4,12 @@ import { z } from "zod";
 import { createClient, getCurrentUserId } from "@/lib/supabase/server";
 import { AppError, toResultAsync, type Result } from "@/lib/errors";
 import { ExerciseSchema, type Exercise } from "@/types/content";
-import { gradeExercise, UserAnswerSchema, type GradeResult, type UserAnswer } from "@/features/exercises/grader";
+import {
+  gradeExercise,
+  UserAnswerSchema,
+  type GradeResult,
+  type UserAnswer,
+} from "@/features/exercises/grader";
 
 const WrongReasonSchema = z.enum(["dont_know_word", "know_but_missed", "trap", "lost_focus"]);
 export type WrongReason = z.infer<typeof WrongReasonSchema>;
@@ -69,7 +74,8 @@ export async function submitExercise(
     if (fetchError) throw new AppError("DB_ERROR", fetchError.message);
     if (!row) throw new AppError("NOT_FOUND", `Exercise "${input.exerciseId}" not found`);
 
-    const questionFields = typeof row.question === "object" && row.question !== null ? row.question : {};
+    const questionFields =
+      typeof row.question === "object" && row.question !== null ? row.question : {};
     const answerFields = typeof row.answer === "object" && row.answer !== null ? row.answer : {};
     const parsedExercise = ExerciseSchema.safeParse({
       id: row.id,
@@ -78,7 +84,10 @@ export async function submitExercise(
       ...answerFields,
     });
     if (!parsedExercise.success) {
-      throw new AppError("INVALID_CONTENT", `Exercise "${input.exerciseId}" failed schema validation`);
+      throw new AppError(
+        "INVALID_CONTENT",
+        `Exercise "${input.exerciseId}" failed schema validation`,
+      );
     }
 
     const grade = gradeExercise(parsedExercise.data, input.answer);

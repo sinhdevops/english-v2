@@ -70,7 +70,12 @@ export default function DevPage() {
       <h2>Lessons</h2>
       <ActionRunner label="getDashboard()" run={() => getDashboard()} />
       <div style={boxStyle}>
-        <input style={inputStyle} value={lessonId} onChange={(e) => setLessonId(e.target.value)} placeholder="lesson id" />
+        <input
+          style={inputStyle}
+          value={lessonId}
+          onChange={(e) => setLessonId(e.target.value)}
+          placeholder="lesson id"
+        />
         <ActionRunner label="getLesson(id)" run={() => getLesson(lessonId)} />
       </div>
 
@@ -101,7 +106,10 @@ export default function DevPage() {
           onChange={(e) => setFlashcardId(e.target.value)}
           placeholder="flashcard id"
         />
-        <ActionRunner label="reviewFlashcard(id, 'good')" run={() => reviewFlashcard(flashcardId, "good")} />
+        <ActionRunner
+          label="reviewFlashcard(id, 'good')"
+          run={() => reviewFlashcard(flashcardId, "good")}
+        />
       </div>
 
       <h2>Speaking</h2>
@@ -126,7 +134,12 @@ export default function DevPage() {
         {uploadOutput && <pre style={preStyle}>{uploadOutput}</pre>}
       </div>
       <div style={boxStyle}>
-        <input style={inputStyle} value={attemptId} onChange={(e) => setAttemptId(e.target.value)} placeholder="attempt id" />
+        <input
+          style={inputStyle}
+          value={attemptId}
+          onChange={(e) => setAttemptId(e.target.value)}
+          placeholder="attempt id"
+        />
         <ActionRunner
           label="gradeSpeaking(id, transcript, part 1)"
           run={() => gradeSpeaking(attemptId, "I live in a small city near the sea.", 1)}
@@ -147,14 +160,29 @@ export default function DevPage() {
       <h2>Tutor</h2>
       <ActionRunner
         label="askTutor(mode: fix)"
-        run={() => askTutor({ context: "lesson l1-d1", question: "I is a student.", mode: "fix", level: "A1" })}
+        run={() =>
+          askTutor({
+            context: "lesson l1-d1",
+            question: "I is a student.",
+            mode: "fix",
+            level: "A1",
+          })
+        }
       />
 
       <h2>Mistakes</h2>
       <ActionRunner label="getMistakes()" run={() => getMistakes()} />
       <div style={boxStyle}>
-        <input style={inputStyle} value={mistakeId} onChange={(e) => setMistakeId(e.target.value)} placeholder="mistake id" />
-        <ActionRunner label="practiceMistake(id, true)" run={() => practiceMistake(mistakeId, true)} />
+        <input
+          style={inputStyle}
+          value={mistakeId}
+          onChange={(e) => setMistakeId(e.target.value)}
+          placeholder="mistake id"
+        />
+        <ActionRunner
+          label="practiceMistake(id, true)"
+          run={() => practiceMistake(mistakeId, true)}
+        />
       </div>
 
       <h2>Progress</h2>

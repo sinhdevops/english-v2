@@ -30,7 +30,9 @@ export async function getMistakes(filter: GetMistakesFilter = {}): Promise<Resul
 
     let query = supabase
       .from("mistake_notes")
-      .select("id, skill, wrong, correct, reason, times_reviewed, times_correct_streak, resolved, created_at")
+      .select(
+        "id, skill, wrong, correct, reason, times_reviewed, times_correct_streak, resolved, created_at",
+      )
       .eq("user_id", userId);
     if (parsed.skill) query = query.eq("skill", parsed.skill);
     if (parsed.resolved !== undefined) query = query.eq("resolved", parsed.resolved);
@@ -38,19 +40,17 @@ export async function getMistakes(filter: GetMistakesFilter = {}): Promise<Resul
     const { data, error } = await query.order("created_at", { ascending: false });
     if (error) throw new AppError("DB_ERROR", error.message);
 
-    return (data ?? []).map(
-      (row): MistakeNote => ({
-        id: row.id,
-        skill: row.skill,
-        wrong: row.wrong,
-        correct: row.correct,
-        reason: row.reason,
-        timesReviewed: row.times_reviewed,
-        timesCorrectStreak: row.times_correct_streak,
-        resolved: row.resolved,
-        createdAt: row.created_at,
-      }),
-    );
+    return (data ?? []).map((row): MistakeNote => ({
+      id: row.id,
+      skill: row.skill,
+      wrong: row.wrong,
+      correct: row.correct,
+      reason: row.reason,
+      timesReviewed: row.times_reviewed,
+      timesCorrectStreak: row.times_correct_streak,
+      resolved: row.resolved,
+      createdAt: row.created_at,
+    }));
   });
 }
 
@@ -63,7 +63,10 @@ export interface PracticeMistakeResult {
 const RESOLVE_STREAK_THRESHOLD = 3;
 
 /** 3 consecutive correct practice attempts resolves the mistake; any wrong attempt resets the streak. */
-export async function practiceMistake(id: string, correct: boolean): Promise<Result<PracticeMistakeResult>> {
+export async function practiceMistake(
+  id: string,
+  correct: boolean,
+): Promise<Result<PracticeMistakeResult>> {
   return toResultAsync(async () => {
     const mistakeId = z.string().uuid().parse(id);
     const isCorrect = z.boolean().parse(correct);

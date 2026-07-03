@@ -39,7 +39,9 @@ function decideStartingPoint(totalPercent: number): { currentLevel: number; curr
   return { currentLevel: 1, currentDay: 29 };
 }
 
-export async function runPlacement(answers: PlacementAnswersInput): Promise<Result<PlacementResult>> {
+export async function runPlacement(
+  answers: PlacementAnswersInput,
+): Promise<Result<PlacementResult>> {
   return toResultAsync(async () => {
     const parsed = PlacementAnswersSchema.parse(answers);
     const supabase = await createClient();
@@ -77,7 +79,12 @@ export async function runPlacement(answers: PlacementAnswersInput): Promise<Resu
     return {
       currentLevel,
       currentDay,
-      scores: { vocab: vocabCorrect, grammar: grammarCorrect, listening: listeningCorrect, totalPercent },
+      scores: {
+        vocab: vocabCorrect,
+        grammar: grammarCorrect,
+        listening: listeningCorrect,
+        totalPercent,
+      },
     };
   });
 }
