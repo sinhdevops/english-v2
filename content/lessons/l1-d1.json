@@ -1,0 +1,203 @@
+{
+  "id": "l1-d1",
+  "levelId": 1,
+  "dayNumber": 1,
+  "title": "Hello! Tôi là ai",
+  "objectiveVi": "Chào hỏi và giới thiệu tên bằng tiếng Anh",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Khi gặp ai đó lần đầu, người Anh thường chào rồi nói tên mình. Câu 'Nice to meet you' dùng khi gặp lần đầu, không dùng lại ở những lần gặp sau.",
+      "contentEn": "Hi! My name is Anna. Nice to meet you.",
+      "examples": [
+        { "en": "Hello, how are you?", "vi": "Xin chào, bạn khỏe không?" },
+        { "en": "Hi, I'm Tom.", "vi": "Chào, tôi là Tom." }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "hello",
+          "ipa": "/həˈloʊ/",
+          "meaningVi": "xin chào",
+          "meaningEnSimple": "a word you say when you meet someone",
+          "collocations": ["say hello", "hello there"],
+          "example": "Hello, nice to meet you.",
+          "audioFile": "/audio/l1-d1/hello.mp3"
+        },
+        {
+          "word": "hi",
+          "ipa": "/haɪ/",
+          "meaningVi": "chào (thân mật)",
+          "meaningEnSimple": "a casual way to say hello",
+          "collocations": ["say hi", "hi there"],
+          "example": "Hi, I'm Anna.",
+          "audioFile": "/audio/l1-d1/hi.mp3"
+        },
+        {
+          "word": "name",
+          "ipa": "/neɪm/",
+          "meaningVi": "tên",
+          "meaningEnSimple": "what you are called",
+          "collocations": ["my name is", "first name"],
+          "example": "My name is Anna.",
+          "audioFile": "/audio/l1-d1/name.mp3"
+        },
+        {
+          "word": "nice",
+          "ipa": "/naɪs/",
+          "meaningVi": "dễ chịu, tốt",
+          "meaningEnSimple": "pleasant or good",
+          "collocations": ["nice to meet you", "nice day"],
+          "example": "Nice to meet you.",
+          "audioFile": "/audio/l1-d1/nice.mp3"
+        },
+        {
+          "word": "meet",
+          "ipa": "/miːt/",
+          "meaningVi": "gặp",
+          "meaningEnSimple": "to see and talk to someone for the first time",
+          "collocations": ["meet you", "meet again"],
+          "example": "Nice to meet you.",
+          "audioFile": "/audio/l1-d1/meet.mp3"
+        },
+        {
+          "word": "you",
+          "ipa": "/juː/",
+          "meaningVi": "bạn",
+          "meaningEnSimple": "the person you are talking to",
+          "collocations": ["thank you", "see you"],
+          "example": "How are you?",
+          "audioFile": "/audio/l1-d1/you.mp3"
+        },
+        {
+          "word": "I",
+          "ipa": "/aɪ/",
+          "meaningVi": "tôi",
+          "meaningEnSimple": "the person speaking",
+          "collocations": ["I am", "I have"],
+          "example": "I am Anna.",
+          "audioFile": "/audio/l1-d1/i.mp3"
+        },
+        {
+          "word": "am",
+          "ipa": "/æm/",
+          "meaningVi": "là (dùng với I)",
+          "meaningEnSimple": "the form of 'be' used with I",
+          "collocations": ["I am", "am not"],
+          "example": "I am from Vietnam.",
+          "audioFile": "/audio/l1-d1/am.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "I am / You are",
+      "formula": "S + am/are + complement",
+      "explanationVi": "Dùng 'am' với chủ ngữ I, dùng 'are' với chủ ngữ you. Đây là 2 dạng của động từ 'to be' ở thì hiện tại.",
+      "examples": [
+        { "en": "I am Anna.", "vi": "Tôi là Anna." },
+        { "en": "You are nice.", "vi": "Bạn thật dễ chịu." }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d1/greetings.mp3",
+      "transcript": "1. Hi, I'm Tom. 2. Hello, nice to meet you. 3. Hi there! 4. Hello, how are you? 5. Nice to meet you too.",
+      "exercises": [
+        {
+          "id": "e1",
+          "type": "mcq",
+          "q": "Câu số 1 người nói tên gì?",
+          "options": ["Tom", "Anna", "Sam", "Linh"],
+          "answerIndex": 0,
+          "explainVi": "Người nói nói 'Hi, I'm Tom.'"
+        },
+        {
+          "id": "e2",
+          "type": "mcq",
+          "q": "Câu nào dùng để hỏi thăm sức khỏe?",
+          "options": ["Hi there!", "Hello, how are you?", "Nice to meet you too.", "Hello, nice to meet you."],
+          "answerIndex": 1,
+          "explainVi": "'How are you?' là câu hỏi thăm."
+        },
+        {
+          "id": "e3",
+          "type": "mcq",
+          "q": "Câu nào dùng khi đáp lại lời làm quen?",
+          "options": ["Hi, I'm Tom.", "Hi there!", "Nice to meet you too.", "Hello, how are you?"],
+          "answerIndex": 2,
+          "explainVi": "'too' cho biết đây là câu đáp lại."
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Hi, I'm ___. Nice to meet you.",
+      "sampleAnswer": "Hi, I'm Anna. Nice to meet you.",
+      "checklist": ["Đọc rõ âm /h/ đầu từ hello/hi", "Nói đúng tên của bạn", "Ngữ điệu lên ở cuối câu chào"]
+    },
+    {
+      "id": "b6-write",
+      "type": "write",
+      "promptText": "Viết 2 câu giới thiệu bản thân (tên và một điều bạn thích).",
+      "minWords": 6,
+      "checklist": ["Có câu 'My name is...'", "Viết hoa chữ cái đầu câu", "Có dấu chấm cuối câu"]
+    },
+    {
+      "id": "b7-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e4",
+          "type": "mcq",
+          "q": "Chọn câu chào phù hợp khi gặp ai đó lần đầu.",
+          "options": ["See you later.", "Nice to meet you.", "Good night.", "Thank you."],
+          "answerIndex": 1,
+          "explainVi": "'Nice to meet you' dùng khi gặp lần đầu."
+        },
+        {
+          "id": "e5",
+          "type": "fill_blank",
+          "q": "My ___ is Anna.",
+          "answer": "name",
+          "acceptAlso": [],
+          "explainVi": "'My name is...' nghĩa là 'Tên tôi là...'"
+        },
+        {
+          "id": "e6",
+          "type": "reorder",
+          "words": ["I", "am", "Anna"],
+          "answer": "I am Anna",
+          "explainVi": "Thứ tự: chủ ngữ - động từ 'to be' - bổ ngữ."
+        },
+        {
+          "id": "e7",
+          "type": "tfng",
+          "statement": "'Nice to meet you' is used every time you see a close friend.",
+          "answer": "F",
+          "explainVi": "Câu này chỉ dùng khi gặp lần đầu."
+        },
+        {
+          "id": "e8",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d1/dictation1.mp3",
+          "answer": "Hello, my name is Anna.",
+          "explainVi": "Nghe và chép lại chính xác câu chào."
+        }
+      ]
+    },
+    {
+      "id": "b8-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Hôm nay hãy chào 1 người bằng tiếng Anh (hoặc tự chào trước gương nếu chưa có ai để chào)."
+    }
+  ]
+}

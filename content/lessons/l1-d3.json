@@ -1,0 +1,175 @@
+{
+  "id": "l1-d3",
+  "levelId": 1,
+  "dayNumber": 3,
+  "title": "Con số quanh tôi",
+  "objectiveVi": "Đếm số 1-20 và hỏi/trả lời về tuổi",
+  "blocks": [
+    {
+      "id": "b1-theory",
+      "type": "theory",
+      "contentVi": "Số đếm từ 1 đến 20 rất quan trọng trong giao tiếp hằng ngày: số điện thoại, tuổi, giá tiền... Chú ý các số 13-19 kết thúc bằng '-teen'.",
+      "contentEn": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty",
+      "examples": [
+        { "en": "I am ten years old.", "vi": "Tôi mười tuổi." },
+        { "en": "She has two brothers.", "vi": "Cô ấy có hai anh trai." }
+      ]
+    },
+    {
+      "id": "b2-vocab",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "one",
+          "ipa": "/wʌn/",
+          "meaningVi": "một",
+          "meaningEnSimple": "the number 1",
+          "collocations": ["number one"],
+          "example": "I have one sister.",
+          "audioFile": "/audio/l1-d3/one.mp3"
+        },
+        {
+          "word": "ten",
+          "ipa": "/tɛn/",
+          "meaningVi": "mười",
+          "meaningEnSimple": "the number 10",
+          "collocations": ["ten years"],
+          "example": "I am ten years old.",
+          "audioFile": "/audio/l1-d3/ten.mp3"
+        },
+        {
+          "word": "twenty",
+          "ipa": "/ˈtwɛnti/",
+          "meaningVi": "hai mươi",
+          "meaningEnSimple": "the number 20",
+          "collocations": ["twenty years old"],
+          "example": "My brother is twenty.",
+          "audioFile": "/audio/l1-d3/twenty.mp3"
+        },
+        {
+          "word": "age",
+          "ipa": "/eɪdʒ/",
+          "meaningVi": "tuổi",
+          "meaningEnSimple": "how many years old someone is",
+          "collocations": ["what is your age"],
+          "example": "What is your age?",
+          "audioFile": "/audio/l1-d3/age.mp3"
+        },
+        {
+          "word": "year",
+          "ipa": "/jɪr/",
+          "meaningVi": "năm, tuổi",
+          "meaningEnSimple": "a period of 12 months",
+          "collocations": ["years old"],
+          "example": "I am nine years old.",
+          "audioFile": "/audio/l1-d3/year.mp3"
+        }
+      ]
+    },
+    {
+      "id": "b3-grammar",
+      "type": "grammar",
+      "title": "How old are you?",
+      "formula": "How old + be + S?  ->  S + be + number + years old.",
+      "explanationVi": "Dùng 'How old are you?' để hỏi tuổi, trả lời bằng 'I am ... years old.'",
+      "examples": [
+        { "en": "How old are you?", "vi": "Bạn bao nhiêu tuổi?" },
+        { "en": "I am twelve years old.", "vi": "Tôi mười hai tuổi." }
+      ]
+    },
+    {
+      "id": "b4-listen",
+      "type": "listen",
+      "audioFile": "/audio/l1-d3/numbers.mp3",
+      "transcript": "seven... fourteen... twenty... three... eighteen",
+      "exercises": [
+        {
+          "id": "e1",
+          "type": "fill_blank",
+          "q": "Số đầu tiên bạn nghe được là: ___",
+          "answer": "seven",
+          "acceptAlso": ["7"],
+          "explainVi": "Số đầu tiên trong audio là 'seven'."
+        },
+        {
+          "id": "e2",
+          "type": "fill_blank",
+          "q": "Số cuối cùng bạn nghe được là: ___",
+          "answer": "eighteen",
+          "acceptAlso": ["18"],
+          "explainVi": "Số cuối cùng trong audio là 'eighteen'."
+        }
+      ]
+    },
+    {
+      "id": "b5-speak",
+      "type": "speak",
+      "promptType": "repeat",
+      "promptText": "Nói số điện thoại của bạn bằng tiếng Anh, đọc từng chữ số một.",
+      "sampleAnswer": "zero, nine, one, two, three, four, five, six, seven",
+      "checklist": ["Đọc rõ từng chữ số", "Ngắt nghỉ hợp lý giữa các cụm số"]
+    },
+    {
+      "id": "b6-reading",
+      "type": "theory",
+      "contentVi": "Đọc đoạn văn ngắn sau và chú ý các con số.",
+      "contentEn": "Hi, I'm Minh. I am ten years old. My sister is seven years old. My mother is thirty-five years old.",
+      "examples": [{ "en": "My sister is seven years old.", "vi": "Em gái tôi bảy tuổi." }]
+    },
+    {
+      "id": "b7-write",
+      "type": "write",
+      "promptText": "Viết tuổi của các thành viên trong gia đình bạn (ít nhất 2 người).",
+      "minWords": 8,
+      "checklist": ["Dùng đúng cấu trúc 'S + is/am + number + years old'", "Viết ít nhất 2 câu"]
+    },
+    {
+      "id": "b8-quiz",
+      "type": "quiz",
+      "exercises": [
+        {
+          "id": "e3",
+          "type": "mcq",
+          "q": "'How old are you?' dùng để hỏi gì?",
+          "options": ["tên", "tuổi", "địa chỉ", "số điện thoại"],
+          "answerIndex": 1,
+          "explainVi": "Câu này dùng để hỏi tuổi."
+        },
+        {
+          "id": "e4",
+          "type": "fill_blank",
+          "q": "I am ten ___ old.",
+          "answer": "years",
+          "acceptAlso": [],
+          "explainVi": "Cấu trúc: 'number + years old'."
+        },
+        {
+          "id": "e5",
+          "type": "reorder",
+          "words": ["How", "old", "are", "you"],
+          "answer": "How old are you",
+          "explainVi": "Thứ tự chuẩn của câu hỏi 'How old'."
+        },
+        {
+          "id": "e6",
+          "type": "tfng",
+          "statement": "Minh's sister is older than Minh.",
+          "answer": "F",
+          "explainVi": "Minh 10 tuổi, em gái 7 tuổi nên em gái nhỏ hơn."
+        },
+        {
+          "id": "e7",
+          "type": "dictation",
+          "audioFile": "/audio/l1-d3/dictation3.mp3",
+          "answer": "I am ten years old.",
+          "explainVi": "Nghe và chép lại chính xác câu."
+        }
+      ]
+    },
+    {
+      "id": "b9-real-life",
+      "type": "realLifeTask",
+      "taskVi": "Đọc to 3 số điện thoại (của bạn hoặc người thân) bằng tiếng Anh."
+    }
+  ]
+}

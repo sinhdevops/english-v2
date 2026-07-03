@@ -173,3 +173,16 @@ export const LessonSchema = z.object({
   blocks: z.array(BlockSchema).min(1),
 });
 export type Lesson = z.infer<typeof LessonSchema>;
+
+// ---------------------------------------------------------------------------
+// Level (content/levels.json) — id 0 is the placement/entry level, no lessons attach to it.
+// ---------------------------------------------------------------------------
+
+export const LevelSchema = z.object({
+  id: z.number().int().nonnegative(),
+  name: nonEmpty,
+  description: nonEmpty,
+  orderNum: z.number().int().nonnegative(),
+  unlockCriteria: z.record(z.string(), z.unknown()).default({}),
+});
+export type Level = z.infer<typeof LevelSchema>;

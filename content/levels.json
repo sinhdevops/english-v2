@@ -1,0 +1,58 @@
+[
+  {
+    "id": 0,
+    "name": "Đầu vào",
+    "description": "Định vị trình độ hiện tại: 40 từ vựng cơ bản, 20 câu ngữ pháp, 5 câu nghe chậm, tự ghi âm 60s.",
+    "orderNum": 0,
+    "unlockCriteria": {}
+  },
+  {
+    "id": 1,
+    "name": "Mất gốc → nền tảng",
+    "description": "IPA + 1500 từ A1-A2 + câu đơn. 16 tuần.",
+    "orderNum": 1,
+    "unlockCriteria": { "requiresPlacementDone": true }
+  },
+  {
+    "id": 2,
+    "name": "Nền tảng → 4.5",
+    "description": "Oxford 3000 + đủ thì + đoạn văn. 16 tuần.",
+    "orderNum": 2,
+    "unlockCriteria": { "requiresGateTestPassLevelId": 1 }
+  },
+  {
+    "id": 3,
+    "name": "4.5 → 5.5",
+    "description": "Làm quen full format IELTS. 12 tuần.",
+    "orderNum": 3,
+    "unlockCriteria": { "requiresGateTestPassLevelId": 2 }
+  },
+  {
+    "id": 4,
+    "name": "5.5 → 6.5",
+    "description": "Đủ 4 kỹ năng band 6+. 16 tuần.",
+    "orderNum": 4,
+    "unlockCriteria": { "requiresGateTestPassLevelId": 3 }
+  },
+  {
+    "id": 5,
+    "name": "6.5 → 7.5",
+    "description": "Độ chính xác + tốc độ. 16 tuần.",
+    "orderNum": 5,
+    "unlockCriteria": { "requiresGateTestPassLevelId": 4 }
+  },
+  {
+    "id": 6,
+    "name": "7.5 → 8.5",
+    "description": "Tinh tế & tự nhiên. 16 tuần.",
+    "orderNum": 6,
+    "unlockCriteria": { "requiresGateTestPassLevelId": 5 }
+  },
+  {
+    "id": 7,
+    "name": "Hướng 9.0",
+    "description": "Hoàn hảo hóa, không giới hạn tuần.",
+    "orderNum": 7,
+    "unlockCriteria": { "requiresGateTestPassLevelId": 6 }
+  }
+]
