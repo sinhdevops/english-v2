@@ -16,7 +16,8 @@ export type AiKind =
   | "generate_dictation"
   | "generate_reading_passage"
   | "generate_cue_card"
-  | "roleplay_turn";
+  | "roleplay_turn"
+  | "generate_lesson";
 
 export type AiTier = "cheap" | "smart";
 
@@ -36,6 +37,7 @@ export interface AiInputMap {
   generate_reading_passage: prompts.GenerateReadingPassageInput;
   generate_cue_card: prompts.GenerateCueCardInput;
   roleplay_turn: prompts.RoleplayTurnInput;
+  generate_lesson: prompts.GenerateLessonInput;
 }
 
 export interface AiOutputMap {
@@ -54,6 +56,7 @@ export interface AiOutputMap {
   generate_reading_passage: prompts.GenerateReadingPassageOutput;
   generate_cue_card: prompts.GenerateCueCardOutput;
   roleplay_turn: prompts.RoleplayTurnOutput;
+  generate_lesson: prompts.GenerateLessonOutput;
 }
 
 interface RegistryEntry<K extends AiKind> {
@@ -144,5 +147,10 @@ export const AI_REGISTRY: Registry = {
     tier: "smart",
     buildPrompt: prompts.buildRoleplayTurnPrompt,
     outputSchema: prompts.RoleplayTurnOutputSchema,
+  },
+  generate_lesson: {
+    tier: "smart",
+    buildPrompt: prompts.buildGenerateLessonPrompt,
+    outputSchema: prompts.GenerateLessonOutputSchema,
   },
 };

@@ -1,0 +1,275 @@
+{
+  "level": 1,
+  "entries": [
+    {
+      "day": 1,
+      "title": "Hello! Tôi là ai",
+      "objectives": ["Chào hỏi cơ bản", "Giới thiệu tên bản thân"],
+      "vocabTheme": "Chào hỏi & giới thiệu (hello, hi, name, nice, meet)",
+      "grammarPoint": "Động từ to be: I am / You are",
+      "pronunciationFocus": "Âm /h/ đầu từ (hello, hi)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 2,
+      "title": "Âm đầu tiên /iː/ vs /ɪ/",
+      "objectives": ["Phân biệt nguyên âm dài /iː/ và ngắn /ɪ/", "Nghe và đọc minimal pairs"],
+      "vocabTheme": "Cặp từ tối thiểu (ship, sheep, sit, seat, big, green)",
+      "grammarPoint": "Ôn to be trong câu đơn",
+      "pronunciationFocus": "/iː/ (dài) vs /ɪ/ (ngắn)",
+      "skills": ["listening", "speaking"]
+    },
+    {
+      "day": 3,
+      "title": "Con số quanh tôi",
+      "objectives": ["Đếm số 1-20", "Hỏi và trả lời về tuổi"],
+      "vocabTheme": "Số đếm 1-20, tuổi (one, ten, twenty, age, year)",
+      "grammarPoint": "How old are you? — I am ... years old",
+      "pronunciationFocus": "Âm cuối -teen vs -ty (thirteen/thirty)",
+      "skills": ["listening", "speaking", "writing"]
+    },
+    {
+      "day": 4,
+      "title": "Gia đình tôi",
+      "objectives": ["Gọi tên thành viên gia đình", "Giới thiệu người thân"],
+      "vocabTheme": "Gia đình (mother, father, sister, brother, family)",
+      "grammarPoint": "This is my... / These are my...",
+      "pronunciationFocus": "Âm /ð/ trong 'mother', 'father', 'brother'",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 5,
+      "title": "Đồ vật trong phòng",
+      "objectives": ["Gọi tên đồ vật quen thuộc", "Mô tả có gì trong phòng"],
+      "vocabTheme": "Đồ vật (table, chair, phone, book, door, window)",
+      "grammarPoint": "There is / There are + a/an",
+      "pronunciationFocus": "Mạo từ a/an trước phụ âm và nguyên âm",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 6,
+      "title": "Âm cuối — thói quen vàng",
+      "objectives": ["Đọc rõ âm cuối /s/ /t/ /k/", "Không nuốt âm cuối như tiếng Việt"],
+      "vocabTheme": "Danh từ số nhiều (books, cats, cups, maps)",
+      "grammarPoint": "Danh từ số nhiều thêm -s",
+      "pronunciationFocus": "Âm cuối /s/, /t/, /k/",
+      "skills": ["listening", "speaking", "writing"]
+    },
+    {
+      "day": 7,
+      "title": "Một ngày của tôi",
+      "objectives": ["Kể các việc làm hằng ngày", "Dùng động từ thường nhật"],
+      "vocabTheme": "Hoạt động hằng ngày (get up, eat, go, work, sleep)",
+      "grammarPoint": "Present Simple với I / You",
+      "pronunciationFocus": "Âm /ɜː/ trong 'work', 'first'",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 8,
+      "title": "Anh ấy, cô ấy làm gì",
+      "objectives": ["Chia động từ ngôi thứ 3 số ít", "Mô tả thói quen của người khác"],
+      "vocabTheme": "Ôn động từ hằng ngày + likes, watches, goes",
+      "grammarPoint": "Present Simple ngôi 3 số ít: V + s/es",
+      "pronunciationFocus": "Âm cuối /s/ /z/ /ɪz/ (works, plays, watches)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 9,
+      "title": "Tôi thích, tôi không thích",
+      "objectives": ["Nói về sở thích", "Dùng câu phủ định present simple"],
+      "vocabTheme": "Sở thích (like, love, hate, music, coffee)",
+      "grammarPoint": "Phủ định: don't / doesn't",
+      "pronunciationFocus": "Rút gọn don't /doʊnt/, doesn't /ˈdʌznt/",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 10,
+      "title": "Ôn tập tuần 1 + mini test",
+      "objectives": ["Củng cố bài 1-9", "Tự đánh giá tiến bộ"],
+      "vocabTheme": "Ôn 60 từ đã học tuần 1-2",
+      "grammarPoint": "Ôn to be, there is/are, present simple",
+      "pronunciationFocus": "Ôn âm cuối và /iː/-/ɪ/",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 11,
+      "title": "Màu sắc & quần áo",
+      "objectives": ["Gọi tên màu và quần áo", "Đặt tính từ trước danh từ"],
+      "vocabTheme": "Màu sắc & quần áo (red, blue, shirt, shoes, hat)",
+      "grammarPoint": "Trật tự tính từ + danh từ (a red shirt)",
+      "pronunciationFocus": "Âm /ʃ/ trong 'shirt', 'shoes'",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 12,
+      "title": "Âm /æ/ vs /e/",
+      "objectives": ["Phân biệt /æ/ và /e/", "Đọc đúng cat vs bed"],
+      "vocabTheme": "Cặp từ (cat, cap, bed, bad, man, men)",
+      "grammarPoint": "Ôn số ít/số nhiều với tính từ",
+      "pronunciationFocus": "/æ/ (miệng rộng) vs /e/",
+      "skills": ["listening", "speaking"]
+    },
+    {
+      "day": 13,
+      "title": "Đồ ăn & thức uống",
+      "objectives": ["Gọi tên món ăn thức uống", "Phân biệt đếm được / không đếm được"],
+      "vocabTheme": "Đồ ăn (rice, water, egg, milk, bread, apple)",
+      "grammarPoint": "some / any với danh từ đếm được & không đếm được",
+      "pronunciationFocus": "Âm /r/ đầu từ (rice, red)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 14,
+      "title": "Ở đâu?",
+      "objectives": ["Mô tả vị trí đồ vật", "Dùng giới từ nơi chốn"],
+      "vocabTheme": "Giới từ nơi chốn (in, on, under, next to, behind)",
+      "grammarPoint": "Giới từ chỉ nơi chốn với there is/are",
+      "pronunciationFocus": "Âm /n/ và /ŋ/ cuối từ (in, thing)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 15,
+      "title": "Bạn làm được gì",
+      "objectives": ["Nói về khả năng", "Dùng can / can't"],
+      "vocabTheme": "Kỹ năng (swim, cook, drive, sing, run)",
+      "grammarPoint": "can / can't + động từ nguyên mẫu",
+      "pronunciationFocus": "Rút gọn can /kən/ và can't /kænt/",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 16,
+      "title": "Âm /θ/ và /ð/",
+      "objectives": ["Đặt lưỡi đúng cho âm 'th'", "Phân biệt think và this"],
+      "vocabTheme": "Từ có 'th' (think, three, this, that, mother)",
+      "grammarPoint": "Ôn this/that/these/those",
+      "pronunciationFocus": "/θ/ (vô thanh) vs /ð/ (hữu thanh)",
+      "skills": ["listening", "speaking"]
+    },
+    {
+      "day": 17,
+      "title": "Thời tiết & mùa",
+      "objectives": ["Mô tả thời tiết", "Nói về các mùa"],
+      "vocabTheme": "Thời tiết & mùa (sunny, rainy, hot, cold, summer)",
+      "grammarPoint": "It is + tính từ (It is sunny today)",
+      "pronunciationFocus": "Âm /aɪ/ trong 'rainy'? — nguyên âm đôi",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 18,
+      "title": "Câu hỏi Yes/No",
+      "objectives": ["Đặt câu hỏi có/không", "Trả lời ngắn Yes/No"],
+      "vocabTheme": "Ôn động từ hằng ngày trong câu hỏi",
+      "grammarPoint": "Do you...? / Does he...? + trả lời ngắn",
+      "pronunciationFocus": "Ngữ điệu lên cuối câu hỏi Yes/No",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 19,
+      "title": "Câu hỏi Wh-",
+      "objectives": ["Hỏi thông tin với Wh-", "Hiểu What/Where/When/Who"],
+      "vocabTheme": "Từ để hỏi (what, where, when, who, why)",
+      "grammarPoint": "Câu hỏi Wh- với do/does",
+      "pronunciationFocus": "Âm /w/ đầu từ (what, where, when)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 20,
+      "title": "Ôn tập tuần 3 + mini test",
+      "objectives": ["Củng cố bài 11-19", "Kiểm tra giữa Level 1"],
+      "vocabTheme": "Ôn từ vựng tuần 3-4",
+      "grammarPoint": "Ôn can, some/any, câu hỏi Yes/No & Wh-",
+      "pronunciationFocus": "Ôn /θ/-/ð/ và /æ/-/e/",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 21,
+      "title": "Đang xảy ra ngay bây giờ",
+      "objectives": ["Mô tả hành động đang diễn ra", "Dùng thì hiện tại tiếp diễn"],
+      "vocabTheme": "Hành động (reading, eating, playing, running)",
+      "grammarPoint": "Present Continuous: am/is/are + V-ing",
+      "pronunciationFocus": "Âm /ŋ/ trong đuôi -ing",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 22,
+      "title": "Âm /ʊ/ vs /uː/",
+      "objectives": ["Phân biệt /ʊ/ ngắn và /uː/ dài", "Đọc đúng book vs food"],
+      "vocabTheme": "Cặp từ (book, foot, food, moon, good, blue)",
+      "grammarPoint": "Ôn present continuous",
+      "pronunciationFocus": "/ʊ/ (ngắn) vs /uː/ (dài)",
+      "skills": ["listening", "speaking"]
+    },
+    {
+      "day": 23,
+      "title": "Sở thích & thời gian rảnh",
+      "objectives": ["Nói về việc thích làm", "Dùng like + V-ing"],
+      "vocabTheme": "Sở thích (reading, cooking, swimming, gaming)",
+      "grammarPoint": "like/love/hate + V-ing",
+      "pronunciationFocus": "Nối âm khi nói (like it, love it)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 24,
+      "title": "Chỉ đường đơn giản",
+      "objectives": ["Hỏi và chỉ đường", "Dùng câu mệnh lệnh"],
+      "vocabTheme": "Chỉ đường (left, right, straight, turn, stop)",
+      "grammarPoint": "Câu mệnh lệnh (Turn left. Go straight.)",
+      "pronunciationFocus": "Âm /l/ và /r/ (left, right)",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 25,
+      "title": "Giá cả & mua sắm",
+      "objectives": ["Hỏi giá", "Mua đồ đơn giản"],
+      "vocabTheme": "Mua sắm (price, money, cheap, expensive, buy)",
+      "grammarPoint": "How much is/are...?",
+      "pronunciationFocus": "Âm /tʃ/ trong 'cheap', 'much'",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 26,
+      "title": "Âm /ɒ/ và /ɔː/",
+      "objectives": ["Phân biệt /ɒ/ ngắn và /ɔː/ dài", "Đọc đúng hot vs talk"],
+      "vocabTheme": "Cặp từ (hot, dog, talk, ball, walk, four)",
+      "grammarPoint": "Ôn how much & câu mệnh lệnh",
+      "pronunciationFocus": "/ɒ/ (ngắn) vs /ɔː/ (dài)",
+      "skills": ["listening", "speaking"]
+    },
+    {
+      "day": 27,
+      "title": "Kể về hôm qua (1) — was/were",
+      "objectives": ["Nói về trạng thái quá khứ", "Dùng was/were"],
+      "vocabTheme": "Trạng thái & nơi chốn quá khứ (yesterday, home, happy)",
+      "grammarPoint": "Past Simple của to be: was / were",
+      "pronunciationFocus": "Âm yếu was /wəz/, were /wə/",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 28,
+      "title": "Kể về hôm qua (2) — động từ -ed",
+      "objectives": ["Kể việc đã làm", "Chia động từ thường quá khứ"],
+      "vocabTheme": "Động từ quá khứ (worked, played, watched, cooked)",
+      "grammarPoint": "Past Simple động từ có quy tắc thêm -ed",
+      "pronunciationFocus": "Đuôi -ed: /t/, /d/, /ɪd/",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 29,
+      "title": "Kể về hôm qua (3) — bất quy tắc",
+      "objectives": ["Dùng động từ bất quy tắc phổ biến", "Kể chuyện quá khứ"],
+      "vocabTheme": "Động từ bất quy tắc (went, had, saw, ate, came)",
+      "grammarPoint": "Past Simple động từ bất quy tắc thường gặp",
+      "pronunciationFocus": "Âm /eɪ/ trong 'came', 'ate'",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    },
+    {
+      "day": 30,
+      "title": "Ôn tập Level 1 + Gate test",
+      "objectives": ["Củng cố toàn bộ Level 1", "Chuẩn bị lên Level 2"],
+      "vocabTheme": "Ôn toàn bộ từ vựng Level 1",
+      "grammarPoint": "Ôn present simple, continuous, past simple",
+      "pronunciationFocus": "Ôn toàn bộ âm đã học",
+      "skills": ["listening", "speaking", "reading", "writing"]
+    }
+  ]
+}

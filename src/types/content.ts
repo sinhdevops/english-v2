@@ -186,3 +186,25 @@ export const LevelSchema = z.object({
   unlockCriteria: z.record(z.string(), z.unknown()).default({}),
 });
 export type Level = z.infer<typeof LevelSchema>;
+
+// ---------------------------------------------------------------------------
+// Curriculum (content/curriculum/level-N.json) — the machine-readable weekly
+// plan that scripts/generate-lesson.ts turns into full lessons.
+// ---------------------------------------------------------------------------
+
+export const CurriculumEntrySchema = z.object({
+  day: z.number().int().positive(),
+  title: nonEmpty,
+  objectives: z.array(nonEmpty).min(1),
+  vocabTheme: nonEmpty,
+  grammarPoint: nonEmpty,
+  pronunciationFocus: nonEmpty,
+  skills: z.array(z.enum(["listening", "speaking", "reading", "writing"])).min(1),
+});
+export type CurriculumEntry = z.infer<typeof CurriculumEntrySchema>;
+
+export const CurriculumSchema = z.object({
+  level: z.number().int().positive(),
+  entries: z.array(CurriculumEntrySchema).min(1),
+});
+export type Curriculum = z.infer<typeof CurriculumSchema>;

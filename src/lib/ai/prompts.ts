@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { LessonSchema, type CurriculumEntry, type Lesson } from "@/types/content";
 
 /**
  * The 15 AI prompts from plan §12, each as a typed builder + Zod output
@@ -513,5 +514,54 @@ export function buildRoleplayTurnPrompt(input: RoleplayTurnInput): PromptMessage
       "💡 {gợi ý ngắn tiếng Việt: sửa lỗi hoặc cách nói tự nhiên hơn, 1 câu}.\n" +
       'Sau 8 lượt, kết thúc bằng 3 nhận xét tổng. Trả lời dạng JSON: {"reply":"..."}',
     user: historyText || "(bắt đầu hội thoại)",
+  };
+}
+
+// ---------------------------------------------------------------------------
+// 16. Generate a full lesson from a curriculum entry (content-authoring only)
+// ---------------------------------------------------------------------------
+//
+// Build-time factory prompt used by scripts/generate-lesson.ts, NOT a
+// user-facing action. Output schema IS LessonSchema — the model must return a
+// complete lesson that passes the same contract as hand-authored content. Two
+// existing lessons are passed as few-shot examples. Uses the SMART model.
+
+export interface GenerateLessonInput {
+  level: number;
+  day: number;
+  entry: CurriculumEntry;
+  examples: Lesson[];
+}
+
+export const GenerateLessonOutputSchema = LessonSchema;
+export type GenerateLessonOutput = Lesson;
+
+export function buildGenerateLessonPrompt(input: GenerateLessonInput): PromptMessages {
+  const lessonId = `l${input.level}-d${input.day}`;
+  const examplesText = input.examples
+    .map((ex, i) => `### Ví dụ ${i + 1}:\n${JSON.stringify(ex, null, 2)}`)
+    .join("\n\n");
+
+  return {
+    system:
+      "Bạn là chuyên gia soạn giáo trình tiếng Anh cho người Việt MẤT GỐC (trình độ A1). " +
+      "Bạn soạn bài học tương tác, song ngữ Việt-Anh, cực ngắn gọn và thực tế. " +
+      "CHỈ trả về JSON hợp lệ đúng cấu trúc lesson, không markdown, không giải thích thêm.",
+    user:
+      `Soạn bài học ngày ${input.day} của Level ${input.level} theo kế hoạch sau:\n` +
+      `${JSON.stringify(input.entry, null, 2)}\n\n` +
+      `Học theo đúng ĐỊNH DẠNG JSON của 2 ví dụ dưới đây (cùng cấu trúc block, cùng phong cách song ngữ):\n\n` +
+      `${examplesText}\n\n` +
+      `RÀNG BUỘC BẮT BUỘC:\n` +
+      `- "id" phải đúng bằng "${lessonId}"; "levelId"=${input.level}; "dayNumber"=${input.day}.\n` +
+      `- Có đủ các block: theory (song ngữ), vocab (6-8 từ đúng chủ đề "${input.entry.vocabTheme}"), ` +
+      `grammar (điểm ngữ pháp "${input.entry.grammarPoint}"), listen (transcript ≤ 40 từ, kèm bài tập), ` +
+      `speak (ghi âm), write, quiz (ĐÚNG 5 câu, trộn loại mcq/fill_blank/reorder/dictation/tfng), realLifeTask.\n` +
+      `- MỌI exercise phải có trường "explainVi" giải thích bằng tiếng Việt.\n` +
+      `- mcq phải có ĐÚNG 4 options; fill_blank phải chứa "___"; dictation phải có audioFile (đặt tạm "/audio/${lessonId}/placeholder.mp3").\n` +
+      `- "id" của mỗi block và mỗi exercise phải là duy nhất trong bài.\n` +
+      `- Chỉ dùng từ vựng trong phạm vi A1, TRỪ các từ đang được dạy trong bài này.\n` +
+      `- Mọi giải thích, mục tiêu, task đều bằng tiếng Việt; nội dung học bằng tiếng Anh.\n` +
+      `Trả về DUY NHẤT object JSON của bài học.`,
   };
 }

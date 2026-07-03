@@ -25,7 +25,12 @@ const GeminiResponseSchema = z.object({
   usageMetadata: z.object({ totalTokenCount: z.number() }).optional(),
 });
 
-async function callGemini(
+/**
+ * Low-level Gemini call. Exported so build-time scripts (e.g.
+ * scripts/generate-lesson.ts) can reuse the exact request plumbing and drive
+ * their own validate/retry loop, instead of callAI's generic one-shot retry.
+ */
+export async function callGemini(
   model: string,
   system: string,
   user: string,
