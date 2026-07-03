@@ -1,3 +1,5 @@
+import { addDaysToDateString, vnDateString } from "@/lib/datetime";
+
 /**
  * Streak update from a `progress_logs`-style "user was active" event.
  *
@@ -13,23 +15,6 @@ export interface StreakState {
   current: number;
   longest: number;
   lastActiveDate: string; // YYYY-MM-DD, Asia/Ho_Chi_Minh calendar date
-}
-
-const VN_OFFSET_MS = 7 * 60 * 60 * 1000;
-
-function vnDateString(date: Date): string {
-  const vnTime = new Date(date.getTime() + VN_OFFSET_MS);
-  const year = vnTime.getUTCFullYear();
-  const month = String(vnTime.getUTCMonth() + 1).padStart(2, "0");
-  const day = String(vnTime.getUTCDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
-}
-
-function addDaysToDateString(dateStr: string, days: number): string {
-  const [year, month, day] = dateStr.split("-").map(Number);
-  const dt = new Date(Date.UTC(year as number, (month as number) - 1, day));
-  dt.setUTCDate(dt.getUTCDate() + days);
-  return dt.toISOString().slice(0, 10);
 }
 
 export function updateStreak(
