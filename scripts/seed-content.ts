@@ -8,7 +8,7 @@
  *
  * Usage: pnpm seed:content
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { LevelSchema, LessonSchema, type Exercise, type Lesson } from "../src/types/content";
@@ -16,6 +16,36 @@ import { createAdminClient } from "../src/lib/supabase/admin";
 import type { Json } from "../src/types/database";
 
 const CONTENT_DIR = path.resolve(__dirname, "../content");
+const PUBLIC_DIR = path.resolve(__dirname, "../public");
+
+function audioFileExists(audioFile: string): boolean {
+  return existsSync(path.join(PUBLIC_DIR, audioFile.replace(/^\//, "")));
+}
+
+/**
+ * Warning-level zod refinement: reports any `audioFile` that points at a
+ * missing file on disk, but never fails validation (no ctx.addIssue) — a
+ * lesson can be seeded before its audio has been generated. Run gen-audio to
+ * clear the warnings.
+ */
+const LessonSchemaWithAudioWarning = LessonSchema.superRefine((lesson) => {
+  for (const block of lesson.blocks) {
+    const files: string[] = [];
+    if (block.type === "vocab") {
+      for (const item of block.items) if (item.audioFile) files.push(item.audioFile);
+    } else if (block.type === "listen") {
+      files.push(block.audioFile);
+      for (const ex of block.exercises) if (ex.type === "dictation") files.push(ex.audioFile);
+    } else if (block.type === "quiz") {
+      for (const ex of block.exercises) if (ex.type === "dictation") files.push(ex.audioFile);
+    }
+    for (const file of files) {
+      if (!audioFileExists(file)) {
+        console.warn(`  [audio warning] ${lesson.id}: missing ${file}`);
+      }
+    }
+  }
+});
 
 function readJson(filePath: string): unknown {
   return JSON.parse(readFileSync(filePath, "utf-8"));
@@ -38,7 +68,7 @@ function loadLessons(): Lesson[] {
 
   for (const file of files) {
     const raw = readJson(path.join(dir, file));
-    const parsed = LessonSchema.safeParse(raw);
+    const parsed = LessonSchemaWithAudioWarning.safeParse(raw);
     if (!parsed.success) {
       console.error(`content/lessons/${file} failed validation:\n${parsed.error.message}`);
       process.exit(1);
@@ -54,7 +84,10 @@ function loadLessons(): Lesson[] {
  * them with `{ id, type, ...question, ...answer }` before grading, so the
  * split itself is just a storage convention — field names must not overlap.
  */
-function splitExercise(ex: Exercise): { question: Record<string, unknown>; answer: Record<string, unknown> } {
+function splitExercise(ex: Exercise): {
+  question: Record<string, unknown>;
+  answer: Record<string, unknown>;
+} {
   switch (ex.type) {
     case "mcq":
       return {
@@ -133,7 +166,9 @@ async function main() {
       ),
   );
   if (vocabRows.length > 0) {
-    const { error } = await supabase.from("vocabularies").upsert(vocabRows, { onConflict: "word,level_id" });
+    const { error } = await supabase
+      .from("vocabularies")
+      .upsert(vocabRows, { onConflict: "word,level_id" });
     if (error) throw new Error(`Seeding vocabularies failed: ${error.message}`);
   }
   console.log(`Seeded ${vocabRows.length} vocabulary entries`);
@@ -150,7 +185,9 @@ async function main() {
       })),
   );
   if (grammarRows.length > 0) {
-    const { error } = await supabase.from("grammar_points").upsert(grammarRows, { onConflict: "title,level_id" });
+    const { error } = await supabase
+      .from("grammar_points")
+      .upsert(grammarRows, { onConflict: "title,level_id" });
     if (error) throw new Error(`Seeding grammar_points failed: ${error.message}`);
   }
   console.log(`Seeded ${grammarRows.length} grammar points`);

@@ -1,0 +1,152 @@
+[
+  {
+    "file": "l1-d1/1-vocab-am.mp3",
+    "text": "am",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-hello.mp3",
+    "text": "hello",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-hi.mp3",
+    "text": "hi",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-i.mp3",
+    "text": "I",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-meet.mp3",
+    "text": "meet",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-name.mp3",
+    "text": "name",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-nice.mp3",
+    "text": "nice",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/1-vocab-you.mp3",
+    "text": "you",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/3-listen.mp3",
+    "text": "1. Hi, I'm Tom. 2. Hello, nice to meet you. 3. Hi there! 4. Hello, how are you? 5. Nice to meet you too.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d1/6-dictation-e8.mp3",
+    "text": "Hello, my name is Anna.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/1-vocab-big.mp3",
+    "text": "big",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/1-vocab-green.mp3",
+    "text": "green",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/1-vocab-seat.mp3",
+    "text": "seat",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/1-vocab-sheep.mp3",
+    "text": "sheep",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/1-vocab-ship.mp3",
+    "text": "ship",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/1-vocab-sit.mp3",
+    "text": "sit",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/2-listen.mp3",
+    "text": "1. ship 2. sheep 3. sit 4. seat 5. big 6. green",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d2/5-dictation-e8.mp3",
+    "text": "I can see a big sheep.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/1-vocab-age.mp3",
+    "text": "age",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/1-vocab-one.mp3",
+    "text": "one",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/1-vocab-ten.mp3",
+    "text": "ten",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/1-vocab-twenty.mp3",
+    "text": "twenty",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/1-vocab-year.mp3",
+    "text": "year",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/3-listen.mp3",
+    "text": "seven... fourteen... twenty... three... eighteen",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  },
+  {
+    "file": "l1-d3/7-dictation-e7.mp3",
+    "text": "I am ten years old.",
+    "voice": "en-US-AriaNeural",
+    "rate": "-15%"
+  }
+]

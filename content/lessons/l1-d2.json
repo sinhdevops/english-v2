@@ -11,8 +11,14 @@
       "contentVi": "Người Việt hay đọc /iː/ và /ɪ/ giống nhau vì tiếng Việt không phân biệt âm dài/ngắn kiểu này. /iː/ kéo dài hơn và miệng mở hẹp hơn /ɪ/.",
       "contentEn": "ship /ʃɪp/ (short) vs sheep /ʃiːp/ (long)",
       "examples": [
-        { "en": "This is a big ship.", "vi": "Đây là một con tàu lớn." },
-        { "en": "I can see a sheep.", "vi": "Tôi thấy một con cừu." }
+        {
+          "en": "This is a big ship.",
+          "vi": "Đây là một con tàu lớn."
+        },
+        {
+          "en": "I can see a sheep.",
+          "vi": "Tôi thấy một con cừu."
+        }
       ]
     },
     {
@@ -24,86 +30,115 @@
           "ipa": "/ʃɪp/",
           "meaningVi": "con tàu",
           "meaningEnSimple": "a large boat",
-          "collocations": ["big ship", "on a ship"],
+          "collocations": [
+            "big ship",
+            "on a ship"
+          ],
           "example": "The ship is very big.",
-          "audioFile": "/audio/l1-d2/ship.mp3"
+          "audioFile": "/audio/l1-d2/1-vocab-ship.mp3"
         },
         {
           "word": "sheep",
           "ipa": "/ʃiːp/",
           "meaningVi": "con cừu",
           "meaningEnSimple": "a farm animal with wool",
-          "collocations": ["a flock of sheep"],
+          "collocations": [
+            "a flock of sheep"
+          ],
           "example": "I see three sheep.",
-          "audioFile": "/audio/l1-d2/sheep.mp3"
+          "audioFile": "/audio/l1-d2/1-vocab-sheep.mp3"
         },
         {
           "word": "sit",
           "ipa": "/sɪt/",
           "meaningVi": "ngồi",
           "meaningEnSimple": "to rest on a chair",
-          "collocations": ["sit down"],
+          "collocations": [
+            "sit down"
+          ],
           "example": "Please sit down.",
-          "audioFile": "/audio/l1-d2/sit.mp3"
+          "audioFile": "/audio/l1-d2/1-vocab-sit.mp3"
         },
         {
           "word": "seat",
           "ipa": "/siːt/",
           "meaningVi": "chỗ ngồi",
           "meaningEnSimple": "a place to sit",
-          "collocations": ["take a seat"],
+          "collocations": [
+            "take a seat"
+          ],
           "example": "This is my seat.",
-          "audioFile": "/audio/l1-d2/seat.mp3"
+          "audioFile": "/audio/l1-d2/1-vocab-seat.mp3"
         },
         {
           "word": "big",
           "ipa": "/bɪg/",
           "meaningVi": "to lớn",
           "meaningEnSimple": "large in size",
-          "collocations": ["big ship", "big city"],
+          "collocations": [
+            "big ship",
+            "big city"
+          ],
           "example": "It's a big ship.",
-          "audioFile": "/audio/l1-d2/big.mp3"
+          "audioFile": "/audio/l1-d2/1-vocab-big.mp3"
         },
         {
           "word": "green",
           "ipa": "/griːn/",
           "meaningVi": "màu xanh lá",
           "meaningEnSimple": "the color of grass",
-          "collocations": ["green tea"],
+          "collocations": [
+            "green tea"
+          ],
           "example": "I like green tea.",
-          "audioFile": "/audio/l1-d2/green.mp3"
+          "audioFile": "/audio/l1-d2/1-vocab-green.mp3"
         }
       ]
     },
     {
       "id": "b3-listen",
       "type": "listen",
-      "audioFile": "/audio/l1-d2/minimal-pairs.mp3",
+      "audioFile": "/audio/l1-d2/2-listen.mp3",
       "transcript": "1. ship 2. sheep 3. sit 4. seat 5. big 6. green",
       "exercises": [
         {
           "id": "e1",
+          "explainVi": "Âm /iː/ dài hơn — đây là 'sheep'.",
           "type": "mcq",
           "q": "Bạn vừa nghe từ nào?",
-          "options": ["ship", "sheep", "sit", "seat"],
-          "answerIndex": 1,
-          "explainVi": "Âm /iː/ dài hơn — đây là 'sheep'."
+          "options": [
+            "ship",
+            "sheep",
+            "sit",
+            "seat"
+          ],
+          "answerIndex": 1
         },
         {
           "id": "e2",
+          "explainVi": "Âm /ɪ/ ngắn hơn — đây là 'sit'.",
           "type": "mcq",
           "q": "Bạn vừa nghe từ nào?",
-          "options": ["sit", "seat", "big", "green"],
-          "answerIndex": 0,
-          "explainVi": "Âm /ɪ/ ngắn hơn — đây là 'sit'."
+          "options": [
+            "sit",
+            "seat",
+            "big",
+            "green"
+          ],
+          "answerIndex": 0
         },
         {
           "id": "e3",
+          "explainVi": "'green' /griːn/ có âm /iː/ dài.",
           "type": "mcq",
           "q": "Từ nào có âm /iː/ (dài)?",
-          "options": ["ship", "sit", "big", "green"],
-          "answerIndex": 3,
-          "explainVi": "'green' /griːn/ có âm /iː/ dài."
+          "options": [
+            "ship",
+            "sit",
+            "big",
+            "green"
+          ],
+          "answerIndex": 3
         }
       ]
     },
@@ -113,14 +148,20 @@
       "promptType": "repeat",
       "promptText": "Đọc to 6 cặp từ: ship-sheep, sit-seat, big-green.",
       "sampleAnswer": "ship, sheep, sit, seat, big, green",
-      "checklist": ["Kéo dài âm /iː/ rõ hơn /ɪ/", "Ghi âm rồi tự nghe lại so sánh với audio mẫu"]
+      "checklist": [
+        "Kéo dài âm /iː/ rõ hơn /ɪ/",
+        "Ghi âm rồi tự nghe lại so sánh với audio mẫu"
+      ]
     },
     {
       "id": "b5-write",
       "type": "write",
       "promptText": "Chép lại 3 cặp từ vừa học (ví dụ: ship - sheep).",
       "minWords": 6,
-      "checklist": ["Viết đúng chính tả từng từ", "Viết đủ 3 cặp"]
+      "checklist": [
+        "Viết đúng chính tả từng từ",
+        "Viết đủ 3 cặp"
+      ]
     },
     {
       "id": "b6-quiz",
@@ -128,41 +169,51 @@
       "exercises": [
         {
           "id": "e4",
+          "explainVi": "'sheep' nghĩa là con cừu.",
           "type": "mcq",
           "q": "'sheep' có nghĩa là gì?",
-          "options": ["con tàu", "con cừu", "cái ghế", "màu xanh"],
-          "answerIndex": 1,
-          "explainVi": "'sheep' nghĩa là con cừu."
+          "options": [
+            "con tàu",
+            "con cừu",
+            "cái ghế",
+            "màu xanh"
+          ],
+          "answerIndex": 1
         },
         {
           "id": "e5",
+          "explainVi": "'sit' /sɪt/ có âm /ɪ/ ngắn.",
           "type": "mcq",
           "q": "Từ nào phát âm với âm /ɪ/ ngắn?",
-          "options": ["seat", "green", "sheep", "sit"],
-          "answerIndex": 3,
-          "explainVi": "'sit' /sɪt/ có âm /ɪ/ ngắn."
+          "options": [
+            "seat",
+            "green",
+            "sheep",
+            "sit"
+          ],
+          "answerIndex": 3
         },
         {
           "id": "e6",
+          "explainVi": "'take a seat' nghĩa là 'ngồi xuống'.",
           "type": "fill_blank",
           "q": "Please take a ___. (chỗ ngồi)",
           "answer": "seat",
-          "acceptAlso": [],
-          "explainVi": "'take a seat' nghĩa là 'ngồi xuống'."
+          "acceptAlso": []
         },
         {
           "id": "e7",
+          "explainVi": "Hai từ khác nhau ở độ dài nguyên âm.",
           "type": "tfng",
           "statement": "'ship' and 'sheep' are pronounced exactly the same.",
-          "answer": "F",
-          "explainVi": "Hai từ khác nhau ở độ dài nguyên âm."
+          "answer": "F"
         },
         {
           "id": "e8",
+          "explainVi": "Nghe và chép lại chính xác câu.",
           "type": "dictation",
-          "audioFile": "/audio/l1-d2/dictation2.mp3",
-          "answer": "I can see a big sheep.",
-          "explainVi": "Nghe và chép lại chính xác câu."
+          "audioFile": "/audio/l1-d2/5-dictation-e8.mp3",
+          "answer": "I can see a big sheep."
         }
       ]
     },

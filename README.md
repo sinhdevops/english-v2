@@ -54,7 +54,8 @@ provider can be swapped by editing a single file.
 | `pnpm test` | `vitest run` |
 | `pnpm db:types` | Regenerates `src/types/database.ts` from the linked Supabase project |
 | `pnpm seed:content` | Validates `content/` and upserts it into Supabase (idempotent) |
-| `pnpm gen:audio` | Points to `scripts/gen-audio.md` (not automated — see that file) |
+| `pnpm audio:manifest` | Rebuilds `content/audio-manifest.json` and rewrites canonical `audioFile` paths into lesson JSON |
+| `pnpm gen:audio` | Synthesizes missing mp3 into `public/audio/` via edge-tts (idempotent). See `scripts/gen-audio/README.md` |
 
 ## Folder structure & conventions
 
