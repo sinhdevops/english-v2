@@ -1,3 +1,4 @@
+import { z } from "zod";
 import type { Exercise } from "@/types/content";
 
 /**
@@ -6,12 +7,14 @@ import type { Exercise } from "@/types/content";
  * of truth for user_exercise_results).
  */
 
-export type UserAnswer =
-  | { type: "mcq"; selectedIndex: number }
-  | { type: "fill_blank"; text: string }
-  | { type: "reorder"; words: string[] }
-  | { type: "tfng"; answer: "T" | "F" | "NG" }
-  | { type: "dictation"; text: string };
+export const UserAnswerSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("mcq"), selectedIndex: z.number().int().min(0) }),
+  z.object({ type: z.literal("fill_blank"), text: z.string() }),
+  z.object({ type: z.literal("reorder"), words: z.array(z.string()) }),
+  z.object({ type: z.literal("tfng"), answer: z.enum(["T", "F", "NG"]) }),
+  z.object({ type: z.literal("dictation"), text: z.string() }),
+]);
+export type UserAnswer = z.infer<typeof UserAnswerSchema>;
 
 export interface WordDiff {
   word: string;
