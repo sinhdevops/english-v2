@@ -16,7 +16,12 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import path from "node:path";
 import { execSync } from "node:child_process";
-import { CurriculumSchema, LessonSchema, type CurriculumEntry, type Lesson } from "../src/types/content";
+import {
+  CurriculumSchema,
+  LessonSchema,
+  type CurriculumEntry,
+  type Lesson,
+} from "../src/types/content";
 import { AI_REGISTRY } from "../src/lib/ai/registry";
 import { callGemini } from "../src/lib/ai";
 import { serverEnv } from "../src/lib/env";
@@ -84,7 +89,10 @@ async function generateOne(
   entry: CurriculumEntry,
   examples: Lesson[],
 ): Promise<GenOutcome> {
-  const model = AI_REGISTRY.generate_lesson.tier === "smart" ? serverEnv.AI_MODEL_SMART : serverEnv.AI_MODEL_CHEAP;
+  const model =
+    AI_REGISTRY.generate_lesson.tier === "smart"
+      ? serverEnv.AI_MODEL_SMART
+      : serverEnv.AI_MODEL_CHEAP;
   const { system, user } = AI_REGISTRY.generate_lesson.buildPrompt({ level, day, entry, examples });
 
   let tokensUsed = 0;
@@ -113,7 +121,9 @@ async function generateOne(
     if (parsed.success) {
       const outFile = path.join(LESSONS_DIR, `l${level}-d${day}.json`);
       writeFileSync(outFile, JSON.stringify(parsed.data, null, 2) + "\n", "utf-8");
-      console.log(`  ✓ day ${day} -> content/lessons/l${level}-d${day}.json (${tokensUsed} tokens)`);
+      console.log(
+        `  ✓ day ${day} -> content/lessons/l${level}-d${day}.json (${tokensUsed} tokens)`,
+      );
       return { day, status: "ok", tokens: tokensUsed };
     }
     lastError = parsed.error.message;
@@ -124,7 +134,9 @@ async function generateOne(
   const rejectFile = path.join(REJECTED_DIR, `l${level}-d${day}.json`);
   writeFileSync(rejectFile, lastRaw, "utf-8");
   writeFileSync(rejectFile.replace(/\.json$/, ".error.txt"), lastError, "utf-8");
-  console.error(`  ✗ day ${day} REJECTED -> content/_rejected/l${level}-d${day}.json (see .error.txt)`);
+  console.error(
+    `  ✗ day ${day} REJECTED -> content/_rejected/l${level}-d${day}.json (see .error.txt)`,
+  );
   return { day, status: "rejected", tokens: tokensUsed };
 }
 
@@ -134,7 +146,9 @@ async function main() {
   const curriculum = loadCurriculum(level);
   const examples = loadExampleLessons();
 
-  console.log(`Generating level ${level}, days ${days.join(", ")} (model ${serverEnv.AI_MODEL_SMART})`);
+  console.log(
+    `Generating level ${level}, days ${days.join(", ")} (model ${serverEnv.AI_MODEL_SMART})`,
+  );
   const outcomes: GenOutcome[] = [];
 
   for (const day of days) {
@@ -162,9 +176,13 @@ async function main() {
   const totalTokens = outcomes.reduce((s, o) => s + o.tokens, 0);
   const estCost = (totalTokens / 1_000_000) * BLENDED_PRICE_PER_M;
   console.log("\n=== Batch report ===");
-  console.log(`  generated: ${ok.length}, rejected: ${outcomes.filter((o) => o.status === "rejected").length}`);
+  console.log(
+    `  generated: ${ok.length}, rejected: ${outcomes.filter((o) => o.status === "rejected").length}`,
+  );
   console.log(`  total tokens: ${totalTokens}`);
-  console.log(`  est. cost: ~$${estCost.toFixed(4)} (${serverEnv.AI_MODEL_SMART}, ~70/30 in/out assumption)`);
+  console.log(
+    `  est. cost: ~$${estCost.toFixed(4)} (${serverEnv.AI_MODEL_SMART}, ~70/30 in/out assumption)`,
+  );
 }
 
 main().catch((error: unknown) => {

@@ -12,6 +12,19 @@ export { createInMemoryAiCacheStore } from "@/lib/ai/cache";
 
 const GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
 
+/**
+ * Transient upstream statuses worth retrying: 429 (rate limit) and 5xx
+ * (500/502/503/504 — "model overloaded" is a frequent 503 on the free tier).
+ * A 4xx other than 429 is a real client error and is not retried.
+ */
+const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
+const MAX_GEMINI_ATTEMPTS = 3;
+const RETRY_BACKOFF_MS = [500, 1500];
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 const GeminiResponseSchema = z.object({
   candidates: z
     .array(
@@ -36,19 +49,33 @@ export async function callGemini(
   user: string,
 ): Promise<{ text: string; tokens: number | null }> {
   const url = `${GEMINI_API_BASE}/${model}:generateContent?key=${serverEnv.AI_API_KEY}`;
-
-  const response = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: user }] }],
-      systemInstruction: { parts: [{ text: system }] },
-      generationConfig: { responseMimeType: "application/json" },
-    }),
+  const body = JSON.stringify({
+    contents: [{ role: "user", parts: [{ text: user }] }],
+    systemInstruction: { parts: [{ text: system }] },
+    generationConfig: { responseMimeType: "application/json" },
   });
 
-  if (!response.ok) {
-    throw new AppError("AI_REQUEST_FAILED", `Gemini request failed with status ${response.status}`);
+  // Retry transient rate-limit / overload responses with backoff; a
+  // non-retryable status (or the final attempt) throws immediately.
+  let response: Response | null = null;
+  for (let attempt = 0; attempt < MAX_GEMINI_ATTEMPTS; attempt++) {
+    response = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body,
+    });
+    if (response.ok) break;
+    const isLastAttempt = attempt === MAX_GEMINI_ATTEMPTS - 1;
+    if (!RETRYABLE_STATUSES.has(response.status) || isLastAttempt) {
+      throw new AppError(
+        "AI_REQUEST_FAILED",
+        `Gemini request failed with status ${response.status}`,
+      );
+    }
+    await sleep(RETRY_BACKOFF_MS[attempt] ?? 1500);
+  }
+  if (!response) {
+    throw new AppError("AI_REQUEST_FAILED", "Gemini request produced no response");
   }
 
   const json: unknown = await response.json();
